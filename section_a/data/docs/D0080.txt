@@ -1,0 +1,10 @@
+Saffron Logistics LLP
+Payslip for the month of November 2026
+Employee Name: Amit Gupta
+Employee ID: E5966
+Earnings: Basic 21,650 | HRA 8,660 | Other 12,990
+Gross Earnings: Rs 43,300
+Total Deductions: Rs 3,300
+Net Pay: Rs 40,000
+Pay Date: 30/11/2026
+Bank A/c: XXXXXX5312

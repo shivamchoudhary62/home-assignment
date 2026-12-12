@@ -1,0 +1,10 @@
+Nimbus Tech Pvt Ltd
+Payslip for the month of November 2026
+Employee Name: Sneha Mehta
+Employee ID: E7606
+Earnings: Basic 21,700 | HRA 8,680 | Other 13,020
+Gross Earnings: Rs 43,400
+Total Deductions: Rs 3,400
+Net Pay: Rs 40,000
+Pay Date: 30/11/2026
+Bank A/c: XXXXXX1828

@@ -1,0 +1,10 @@
+Kestrel Foods Pvt Ltd
+Payslip for the month of November 2026
+Employee Name: Vihaan Mehta
+Employee ID: E7233
+Earnings: Basic 34,500 | HRA 13,800 | Other 20,700
+Gross Earnings: Rs 69,000
+Total Deductions: Rs 9,000
+Net Pay: Rs 60,000
+Pay Date: 30/11/2026
+Bank A/c: XXXXXX4780

@@ -1,0 +1,10 @@
+Nimbus Tech Pvt Ltd
+Payslip for the month of November 2026
+Employee Name: Ananya Reddy
+Employee ID: E4943
+Earnings: Basic 53,350 | HRA 21,340 | Other 32,010
+Gross Earnings: Rs 1,06,700
+Total Deductions: Rs 11,700
+Net Pay: Rs 95,000
+Pay Date: 30/11/2026
+Bank A/c: XXXXXX2486

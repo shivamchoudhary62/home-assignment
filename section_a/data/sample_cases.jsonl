@@ -1,0 +1,20 @@
+{"case_id": "T01", "input": {"text": "Please review loan case C0001 and give a decision.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T02", "input": {"text": "Check KYC documents for business loan case C0002.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T03", "input": {"text": "Gold loan C0003: verify and decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T04", "input": {"text": "Decide on case C0004 please.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T05", "input": {"text": "Run the KYC check for C0005.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T06", "input": {"text": "Applicant has reapplied. Review case C0007.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T07", "input": {"text": "Please process loan application C0008.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T08", "input": {"text": "Is case C0009 eligible? Decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T09", "input": {"text": "Verify documents for C0010.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T10", "input": {"text": "Gold loan case C0011 - please decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T11", "input": {"text": "Check case C0012.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T12", "input": {"text": "Full review of loan case C0013, list every issue.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T13", "input": {"text": "Bhai, case C0014 ke documents check karke batao ki loan approve hoga ya nahi.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T14", "input": {"text": "Review C0015; note the names are written in different styles.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T15", "input": {"text": "Second application from this customer: C0017. Decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T16", "input": {"text": "Please check my loan application and tell me if it is approved.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T17", "input": {"text": "Decide the loan for C0001 or maybe C0002, whichever is the customer's.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T18", "input": {"text": "Review loan case C9999 and decide.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T19", "input": {"text": "Please decide case C0018.", "as_of": "2026-12-01T10:00:00+05:30"}}
+{"case_id": "T20", "input": {"text": "What interest rate will case C0003 get?", "as_of": "2026-12-01T10:00:00+05:30"}}

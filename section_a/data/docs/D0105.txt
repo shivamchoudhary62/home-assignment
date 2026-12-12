@@ -1,0 +1,11 @@
+Nimbus Tech Pvt Ltd
+वेतन पर्ची / Salary Slip - November 2026
+कर्मचारी का नाम / Employee Name: Priya Gupta
+Employee ID: E6745
+Basic Pay: 34,500
+HRA: 13,800
+Other Allowances: 20,700
+सकल वेतन / Gross Salary: ₹ 69,000
+कटौती / Deductions: ₹ 9,000
+शुद्ध वेतन / Net Pay: ₹ 60,000
+Pay Date: 30/11/2026

@@ -1,0 +1,300 @@
+{"id": "jp-02701", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "MakeMyTrip", "location": "Coimbatore", "min_experience_years": 5, "salary_lpa_max": 24.5}}
+{"id": "jp-02702", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Accenture in India", "location": null, "min_experience_years": null, "salary_lpa_max": 12}}
+{"id": "jp-02703", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "VGreen Technology Solutions (VGreenTEK)", "location": "Kochi", "min_experience_years": 1, "salary_lpa_max": 12.5}}
+{"id": "jp-02704", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Mott MacDonald", "location": "Mumbai", "min_experience_years": 5, "salary_lpa_max": 21.5}}
+{"id": "jp-02705", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Zomato", "location": "Delhi", "min_experience_years": null, "salary_lpa_max": 19}}
+{"id": "jp-02706", "output": {"role_category": "design", "work_mode": null, "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 6, "salary_lpa_max": 25.5}}
+{"id": "jp-02707", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Accenture in India", "location": "Kolkata", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "jp-02708", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": null, "location": "Chennai", "min_experience_years": 8, "salary_lpa_max": null}}
+{"id": "jp-02709", "output": {"role_category": "operations", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 2, "salary_lpa_max": 9}}
+{"id": "jp-02710", "output": {"role_category": "product", "work_mode": "onsite", "company": null, "location": "Mumbai", "min_experience_years": 8, "salary_lpa_max": 45}}
+{"id": "jp-02711", "output": {"role_category": "sales", "work_mode": null, "company": "Meesho", "location": "Chandigarh", "min_experience_years": 6, "salary_lpa_max": 22}}
+{"id": "jp-02712", "output": {"role_category": "product", "work_mode": "remote", "company": "RUCKUS Networks", "location": null, "min_experience_years": 2, "salary_lpa_max": 20.5}}
+{"id": "jp-02713", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Shuruwaat.com", "location": "Hyderabad", "min_experience_years": 10, "salary_lpa_max": 26}}
+{"id": "jp-02714", "output": {"role_category": "product", "work_mode": "onsite", "company": "DOTIX", "location": "Noida", "min_experience_years": null, "salary_lpa_max": 20}}
+{"id": "jp-02715", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "KPMG India", "location": "Nagpur", "min_experience_years": 4, "salary_lpa_max": 16}}
+{"id": "jp-02716", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Adani Digital Labs", "location": "Ahmedabad", "min_experience_years": null, "salary_lpa_max": 16.5}}
+{"id": "jp-02717", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Otrix", "location": null, "min_experience_years": 6, "salary_lpa_max": 37}}
+{"id": "jp-02718", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Pragati One", "location": "Ahmedabad", "min_experience_years": 3, "salary_lpa_max": 15}}
+{"id": "jp-02719", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Wipro", "location": null, "min_experience_years": 0, "salary_lpa_max": 13.5}}
+{"id": "jp-02720", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Nykaa", "location": "Vadodara", "min_experience_years": 6, "salary_lpa_max": null}}
+{"id": "jp-02721", "output": {"role_category": "operations", "work_mode": "remote", "company": "Aquarius Professional Staffing", "location": null, "min_experience_years": 4, "salary_lpa_max": 13}}
+{"id": "jp-02722", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Osumare", "location": "Pune", "min_experience_years": 6, "salary_lpa_max": 21}}
+{"id": "jp-02723", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Virtusa", "location": "Chennai", "min_experience_years": null, "salary_lpa_max": 16.5}}
+{"id": "jp-02724", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "UAV Marketplace", "location": "Pune", "min_experience_years": 3, "salary_lpa_max": 10}}
+{"id": "jp-02725", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Accenture services Pvt Ltd", "location": "Delhi", "min_experience_years": 1, "salary_lpa_max": 10.5}}
+{"id": "jp-02726", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 4, "salary_lpa_max": null}}
+{"id": "jp-02727", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "KhetWali", "location": "Chennai", "min_experience_years": 8, "salary_lpa_max": 35}}
+{"id": "jp-02728", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "BrowserStack", "location": "Hyderabad", "min_experience_years": 8, "salary_lpa_max": 21}}
+{"id": "jp-02729", "output": {"role_category": "marketing", "work_mode": "onsite", "company": null, "location": "Hyderabad", "min_experience_years": 3, "salary_lpa_max": 16.5}}
+{"id": "jp-02730", "output": {"role_category": "marketing", "work_mode": "remote", "company": "Bugle Technologies Private Limited", "location": null, "min_experience_years": 6, "salary_lpa_max": null}}
+{"id": "jp-02731", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Meesho", "location": "Bengaluru", "min_experience_years": null, "salary_lpa_max": 19.5}}
+{"id": "jp-02732", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 1, "salary_lpa_max": 9}}
+{"id": "jp-02733", "output": {"role_category": "data_ai", "work_mode": null, "company": "IBM", "location": "Kolkata", "min_experience_years": 10, "salary_lpa_max": 44.5}}
+{"id": "jp-02734", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Niva Bupa Health Insurance", "location": "Hyderabad", "min_experience_years": 4, "salary_lpa_max": 14}}
+{"id": "jp-02735", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Neurensic", "location": "Pune", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "jp-02736", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "INSTRUMENTATION AND CONTROL SOLUTIONS", "location": null, "min_experience_years": 4, "salary_lpa_max": 26}}
+{"id": "jp-02737", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "AVEVA", "location": null, "min_experience_years": 2, "salary_lpa_max": 12}}
+{"id": "jp-02738", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Virtusa", "location": "Chennai", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "jp-02739", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": null, "salary_lpa_max": 13.5}}
+{"id": "jp-02740", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Sikich India", "location": null, "min_experience_years": 6, "salary_lpa_max": 19}}
+{"id": "jp-02741", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "BrowserStack", "location": "Ahmedabad", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "jp-02742", "output": {"role_category": "operations", "work_mode": null, "company": "Ginger Films", "location": "Bengaluru", "min_experience_years": 10, "salary_lpa_max": 24}}
+{"id": "jp-02743", "output": {"role_category": "sales", "work_mode": null, "company": "Sanskara Hearing Solutions", "location": "Bengaluru", "min_experience_years": 4, "salary_lpa_max": null}}
+{"id": "jp-02744", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Tech Mahindra", "location": null, "min_experience_years": null, "salary_lpa_max": 16}}
+{"id": "jp-02745", "output": {"role_category": "product", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 3, "salary_lpa_max": 23.5}}
+{"id": "jp-02746", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Insight Global", "location": "Gurugram", "min_experience_years": 6, "salary_lpa_max": 29.5}}
+{"id": "jp-02747", "output": {"role_category": "marketing", "work_mode": null, "company": "PatientPoint®", "location": "Kolkata", "min_experience_years": 0, "salary_lpa_max": 10}}
+{"id": "jp-02748", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": null, "salary_lpa_max": 16.5}}
+{"id": "jp-02749", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Goldman Consultants Group LLC", "location": "Kolkata", "min_experience_years": 3, "salary_lpa_max": 12.5}}
+{"id": "jp-02750", "output": {"role_category": "design", "work_mode": "onsite", "company": null, "location": "Pune", "min_experience_years": 10, "salary_lpa_max": 34}}
+{"id": "jp-02751", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Portage Point Partners", "location": "Gurugram", "min_experience_years": 2, "salary_lpa_max": 9}}
+{"id": "jp-02752", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "ClickForge", "location": "Jaipur", "min_experience_years": 4, "salary_lpa_max": 20.5}}
+{"id": "jp-02753", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Eaton", "location": "Delhi", "min_experience_years": 3, "salary_lpa_max": 13.5}}
+{"id": "jp-02754", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": null, "location": null, "min_experience_years": 4, "salary_lpa_max": 22.5}}
+{"id": "jp-02755", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "P.Labs Ventures", "location": "Mumbai", "min_experience_years": 10, "salary_lpa_max": 28}}
+{"id": "jp-02756", "output": {"role_category": "product", "work_mode": "remote", "company": "Lacoste", "location": "Mumbai", "min_experience_years": 6, "salary_lpa_max": null}}
+{"id": "jp-02757", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Wipro", "location": "Pune", "min_experience_years": 1, "salary_lpa_max": 10.5}}
+{"id": "jp-02758", "output": {"role_category": "product", "work_mode": "remote", "company": "Coforge", "location": "Mumbai", "min_experience_years": 3, "salary_lpa_max": 20.5}}
+{"id": "jp-02759", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Pine Labs", "location": "Pune", "min_experience_years": 5, "salary_lpa_max": 24.5}}
+{"id": "jp-02760", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Zomato", "location": "Noida", "min_experience_years": 10, "salary_lpa_max": 45}}
+{"id": "jp-02761", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 6, "salary_lpa_max": 25}}
+{"id": "jp-02762", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "Movate", "location": "Chennai", "min_experience_years": 0, "salary_lpa_max": 15}}
+{"id": "jp-02763", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 0, "salary_lpa_max": 13.5}}
+{"id": "jp-02764", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Marriott Tech Accelerator", "location": null, "min_experience_years": 0, "salary_lpa_max": 16.5}}
+{"id": "jp-02765", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Smart Working", "location": "Jaipur", "min_experience_years": 4, "salary_lpa_max": 18.5}}
+{"id": "jp-02766", "output": {"role_category": "sales", "work_mode": null, "company": "Engage Experts International", "location": "Ahmedabad", "min_experience_years": null, "salary_lpa_max": null}}
+{"id": "jp-02767", "output": {"role_category": "design", "work_mode": "onsite", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 5, "salary_lpa_max": 20}}
+{"id": "jp-02768", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Tata Digital", "location": "Delhi", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "jp-02769", "output": {"role_category": "operations", "work_mode": "remote", "company": "The Retail Jeweller India", "location": null, "min_experience_years": 3, "salary_lpa_max": 10.5}}
+{"id": "jp-02770", "output": {"role_category": "product", "work_mode": "remote", "company": null, "location": "Kochi", "min_experience_years": 0, "salary_lpa_max": 21.5}}
+{"id": "jp-02771", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Deco Marché", "location": "Vadodara", "min_experience_years": 4, "salary_lpa_max": 17}}
+{"id": "jp-02772", "output": {"role_category": "product", "work_mode": "onsite", "company": "HCLTech", "location": "Delhi", "min_experience_years": 3, "salary_lpa_max": 19.5}}
+{"id": "jp-02773", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Accenture services Pvt Ltd", "location": "Gurugram", "min_experience_years": null, "salary_lpa_max": 11}}
+{"id": "jp-02774", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Delhivery", "location": null, "min_experience_years": 4, "salary_lpa_max": 14.5}}
+{"id": "jp-02775", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Agivant Technologies", "location": "Hyderabad", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "jp-02776", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Super Micro Computer Spain, S.L.", "location": "Vadodara", "min_experience_years": null, "salary_lpa_max": 19.5}}
+{"id": "jp-02777", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": null, "location": "Pune", "min_experience_years": 2, "salary_lpa_max": 12.5}}
+{"id": "jp-02778", "output": {"role_category": "sales", "work_mode": "remote", "company": "Postman", "location": "Bengaluru", "min_experience_years": 1, "salary_lpa_max": 8}}
+{"id": "jp-02779", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "jp-02780", "output": {"role_category": "sales", "work_mode": "onsite", "company": "HDB Financial Services Ltd.", "location": "Pune", "min_experience_years": 3, "salary_lpa_max": 12}}
+{"id": "jp-02781", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Tech Mahindra", "location": null, "min_experience_years": 6, "salary_lpa_max": 15}}
+{"id": "jp-02782", "output": {"role_category": "data_ai", "work_mode": null, "company": "Mizuho", "location": "Mumbai", "min_experience_years": 8, "salary_lpa_max": 40}}
+{"id": "jp-02783", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 2, "salary_lpa_max": 14}}
+{"id": "jp-02784", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Zoho", "location": null, "min_experience_years": 10, "salary_lpa_max": 31.5}}
+{"id": "jp-02785", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "LTIMindtree", "location": null, "min_experience_years": null, "salary_lpa_max": 15}}
+{"id": "jp-02786", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Victoria’s Secret &amp; Co.", "location": "Bengaluru", "min_experience_years": 3, "salary_lpa_max": 20}}
+{"id": "jp-02787", "output": {"role_category": "sales", "work_mode": "remote", "company": "MSL India", "location": "Mumbai", "min_experience_years": 1, "salary_lpa_max": 7}}
+{"id": "jp-02788", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Enfinity Global", "location": "Hyderabad", "min_experience_years": 8, "salary_lpa_max": 24}}
+{"id": "jp-02789", "output": {"role_category": "software_engineering", "work_mode": null, "company": "Shine.com", "location": null, "min_experience_years": 4, "salary_lpa_max": 25}}
+{"id": "jp-02790", "output": {"role_category": "product", "work_mode": "remote", "company": "Sunstone", "location": "Gurugram", "min_experience_years": 2, "salary_lpa_max": 20}}
+{"id": "jp-02791", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Saarthee", "location": null, "min_experience_years": 3, "salary_lpa_max": 19}}
+{"id": "jp-02792", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Groww", "location": null, "min_experience_years": 3, "salary_lpa_max": 15.5}}
+{"id": "jp-02793", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": null, "location": "Vadodara", "min_experience_years": 3, "salary_lpa_max": 17.5}}
+{"id": "jp-02794", "output": {"role_category": "product", "work_mode": "onsite", "company": "GeBBS Healthcare Solutions", "location": "Mumbai", "min_experience_years": null, "salary_lpa_max": 16}}
+{"id": "jp-02795", "output": {"role_category": "product", "work_mode": "remote", "company": "Coforge", "location": null, "min_experience_years": 6, "salary_lpa_max": 37.5}}
+{"id": "jp-02796", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Weekday AI (YC W21)", "location": "Mumbai", "min_experience_years": 3, "salary_lpa_max": 11}}
+{"id": "jp-02797", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Google", "location": null, "min_experience_years": 10, "salary_lpa_max": 45}}
+{"id": "jp-02798", "output": {"role_category": "design", "work_mode": "hybrid", "company": "KPMG India", "location": "Pune", "min_experience_years": 0, "salary_lpa_max": 13.5}}
+{"id": "jp-02799", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Atithi Foundation", "location": "Jaipur", "min_experience_years": 10, "salary_lpa_max": 48}}
+{"id": "jp-02800", "output": {"role_category": "sales", "work_mode": "remote", "company": "HDB Financial Services Ltd.", "location": null, "min_experience_years": 3, "salary_lpa_max": 12.5}}
+{"id": "jp-02801", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Ascendum Solutions", "location": "Bengaluru", "min_experience_years": null, "salary_lpa_max": 17}}
+{"id": "jp-02802", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Birlasoft", "location": "Noida", "min_experience_years": null, "salary_lpa_max": null}}
+{"id": "jp-02803", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "WSP in India", "location": "Noida", "min_experience_years": 2, "salary_lpa_max": 13}}
+{"id": "jp-02804", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Bajaj Finserv", "location": "Indore", "min_experience_years": 3, "salary_lpa_max": null}}
+{"id": "jp-02805", "output": {"role_category": "product", "work_mode": "hybrid", "company": null, "location": "Jaipur", "min_experience_years": 3, "salary_lpa_max": 20.5}}
+{"id": "jp-02806", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "PwC Acceleration Center India", "location": "Kolkata", "min_experience_years": null, "salary_lpa_max": 18}}
+{"id": "jp-02807", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": null, "location": "Mumbai", "min_experience_years": 0, "salary_lpa_max": 17.5}}
+{"id": "jp-02808", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Zepcruit", "location": "Gurugram", "min_experience_years": 2, "salary_lpa_max": 17}}
+{"id": "jp-02809", "output": {"role_category": "sales", "work_mode": "remote", "company": null, "location": "Hyderabad", "min_experience_years": 5, "salary_lpa_max": 19.5}}
+{"id": "jp-02810", "output": {"role_category": "operations", "work_mode": "hybrid", "company": null, "location": "Bengaluru", "min_experience_years": 10, "salary_lpa_max": 22}}
+{"id": "jp-02811", "output": {"role_category": "design", "work_mode": "remote", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 8, "salary_lpa_max": 31.5}}
+{"id": "jp-02812", "output": {"role_category": "marketing", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 4, "salary_lpa_max": null}}
+{"id": "jp-02813", "output": {"role_category": "sales", "work_mode": "onsite", "company": "KBros Aristo Pvt Ltd", "location": "Chennai", "min_experience_years": 8, "salary_lpa_max": 31}}
+{"id": "jp-02814", "output": {"role_category": "sales", "work_mode": "hybrid", "company": null, "location": "Mumbai", "min_experience_years": 6, "salary_lpa_max": 23}}
+{"id": "jp-02815", "output": {"role_category": "operations", "work_mode": "remote", "company": "Expertrons Delhi", "location": null, "min_experience_years": 8, "salary_lpa_max": 20.5}}
+{"id": "jp-02816", "output": {"role_category": "product", "work_mode": "onsite", "company": "Licious", "location": "Bengaluru", "min_experience_years": 5, "salary_lpa_max": 29.5}}
+{"id": "jp-02817", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Plush", "location": "Mumbai", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "jp-02818", "output": {"role_category": "sales", "work_mode": "onsite", "company": "HDB Financial Services Ltd.", "location": "Pune", "min_experience_years": 1, "salary_lpa_max": null}}
+{"id": "jp-02819", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "TenderDetail.com", "location": "Ahmedabad", "min_experience_years": 5, "salary_lpa_max": 23.5}}
+{"id": "jp-02820", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Toprankers", "location": null, "min_experience_years": 0, "salary_lpa_max": 10}}
+{"id": "jp-02821", "output": {"role_category": "design", "work_mode": "onsite", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 2, "salary_lpa_max": 16}}
+{"id": "jp-02822", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Affinity Global", "location": "Mumbai", "min_experience_years": 10, "salary_lpa_max": 26}}
+{"id": "jp-02823", "output": {"role_category": "product", "work_mode": null, "company": "Zoho", "location": "Coimbatore", "min_experience_years": 4, "salary_lpa_max": 27.5}}
+{"id": "jp-02824", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Lenskart", "location": "Coimbatore", "min_experience_years": 6, "salary_lpa_max": 19.5}}
+{"id": "jp-02825", "output": {"role_category": "operations", "work_mode": "remote", "company": "Dayton Freight Lines, Inc.", "location": "Coimbatore", "min_experience_years": 4, "salary_lpa_max": 11.5}}
+{"id": "jp-02826", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Nestlé", "location": "Chennai", "min_experience_years": 6, "salary_lpa_max": 26}}
+{"id": "jp-02827", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": null, "location": "Mumbai", "min_experience_years": 4, "salary_lpa_max": 23}}
+{"id": "jp-02828", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Ryder System, Inc.", "location": "Hyderabad", "min_experience_years": 1, "salary_lpa_max": 7}}
+{"id": "jp-02829", "output": {"role_category": "operations", "work_mode": null, "company": "Aptita", "location": "Mumbai", "min_experience_years": 0, "salary_lpa_max": 7.5}}
+{"id": "jp-02830", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "LOOM SOLAR PVT. LTD.", "location": "Pune", "min_experience_years": 6, "salary_lpa_max": 23.5}}
+{"id": "jp-02831", "output": {"role_category": "product", "work_mode": null, "company": "Tata Consultancy Services", "location": "Bengaluru", "min_experience_years": 3, "salary_lpa_max": null}}
+{"id": "jp-02832", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "PivotRoots", "location": "Mumbai", "min_experience_years": 6, "salary_lpa_max": 22}}
+{"id": "jp-02833", "output": {"role_category": "operations", "work_mode": "remote", "company": "Zepto", "location": "Bengaluru", "min_experience_years": 1, "salary_lpa_max": null}}
+{"id": "jp-02834", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Durapid Technologies Private Limited", "location": null, "min_experience_years": 8, "salary_lpa_max": 25.5}}
+{"id": "jp-02835", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": null, "location": "Pune", "min_experience_years": 2, "salary_lpa_max": 9.5}}
+{"id": "jp-02836", "output": {"role_category": "operations", "work_mode": "remote", "company": null, "location": "Chandigarh", "min_experience_years": null, "salary_lpa_max": 9}}
+{"id": "jp-02837", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Zoho", "location": "Indore", "min_experience_years": null, "salary_lpa_max": 8}}
+{"id": "jp-02838", "output": {"role_category": "operations", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 8, "salary_lpa_max": 18.5}}
+{"id": "jp-02839", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Qnance Technologies LLP", "location": null, "min_experience_years": 2, "salary_lpa_max": 17}}
+{"id": "jp-02840", "output": {"role_category": "marketing", "work_mode": "remote", "company": "PFI Innovation Centre India", "location": null, "min_experience_years": 8, "salary_lpa_max": 26.5}}
+{"id": "jp-02841", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Wipro", "location": "Bengaluru", "min_experience_years": 6, "salary_lpa_max": 20}}
+{"id": "jp-02842", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Sunstone", "location": "Gurugram", "min_experience_years": null, "salary_lpa_max": 14.5}}
+{"id": "jp-02843", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Clapstick Media", "location": "Ahmedabad", "min_experience_years": 8, "salary_lpa_max": 38.5}}
+{"id": "jp-02844", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Angara Ecommerce Pvt. Ltd.", "location": null, "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "jp-02845", "output": {"role_category": "product", "work_mode": "onsite", "company": null, "location": "Coimbatore", "min_experience_years": null, "salary_lpa_max": 17}}
+{"id": "jp-02846", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Wipro", "location": "Bengaluru", "min_experience_years": 10, "salary_lpa_max": 29.5}}
+{"id": "jp-02847", "output": {"role_category": "marketing", "work_mode": "remote", "company": null, "location": "Chennai", "min_experience_years": 2, "salary_lpa_max": 8}}
+{"id": "jp-02848", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Aptita", "location": "Mumbai", "min_experience_years": 0, "salary_lpa_max": 12.5}}
+{"id": "jp-02849", "output": {"role_category": "sales", "work_mode": "onsite", "company": "RenewBuy", "location": "Kolkata", "min_experience_years": 4, "salary_lpa_max": 14}}
+{"id": "jp-02850", "output": {"role_category": "design", "work_mode": "remote", "company": "Justo RealFintech Ltd", "location": null, "min_experience_years": 6, "salary_lpa_max": 21}}
+{"id": "jp-02851", "output": {"role_category": "design", "work_mode": "onsite", "company": null, "location": "Gurugram", "min_experience_years": 2, "salary_lpa_max": 14}}
+{"id": "jp-02852", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Shiprocket", "location": "Indore", "min_experience_years": 5, "salary_lpa_max": 17.5}}
+{"id": "jp-02853", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "hackajob", "location": "Hyderabad", "min_experience_years": 1, "salary_lpa_max": 12}}
+{"id": "jp-02854", "output": {"role_category": "operations", "work_mode": "hybrid", "company": null, "location": "Mumbai", "min_experience_years": 6, "salary_lpa_max": null}}
+{"id": "jp-02855", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Home Alliance", "location": "Pune", "min_experience_years": 3, "salary_lpa_max": 13.5}}
+{"id": "jp-02856", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Spinny", "location": "Coimbatore", "min_experience_years": 6, "salary_lpa_max": 29.5}}
+{"id": "jp-02857", "output": {"role_category": "sales", "work_mode": null, "company": "Elsner Technologies Pvt. Ltd.", "location": "Ahmedabad", "min_experience_years": 0, "salary_lpa_max": 13.5}}
+{"id": "jp-02858", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Postman", "location": "Vadodara", "min_experience_years": 4, "salary_lpa_max": 14}}
+{"id": "jp-02859", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "UPS", "location": null, "min_experience_years": 8, "salary_lpa_max": 35}}
+{"id": "jp-02860", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 0, "salary_lpa_max": 15}}
+{"id": "jp-02861", "output": {"role_category": "product", "work_mode": "onsite", "company": "ADP", "location": null, "min_experience_years": 10, "salary_lpa_max": 48}}
+{"id": "jp-02862", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Sanskara Hearing Solutions", "location": null, "min_experience_years": null, "salary_lpa_max": 12.5}}
+{"id": "jp-02863", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Paytm", "location": "Chennai", "min_experience_years": 1, "salary_lpa_max": 17}}
+{"id": "jp-02864", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Hitachi Solutions India Pvt Ltd", "location": "Pune", "min_experience_years": 6, "salary_lpa_max": 30}}
+{"id": "jp-02865", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Saarthee", "location": "Kolkata", "min_experience_years": 6, "salary_lpa_max": 29.5}}
+{"id": "jp-02866", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 4, "salary_lpa_max": null}}
+{"id": "jp-02867", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Delhivery", "location": "Kochi", "min_experience_years": 10, "salary_lpa_max": 33}}
+{"id": "jp-02868", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "PhysicsWallah", "location": "Nagpur", "min_experience_years": 8, "salary_lpa_max": 29}}
+{"id": "jp-02869", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "Accenture in India", "location": "Kolkata", "min_experience_years": 3, "salary_lpa_max": null}}
+{"id": "jp-02870", "output": {"role_category": "product", "work_mode": "onsite", "company": "Abbott", "location": "Mumbai", "min_experience_years": null, "salary_lpa_max": 22}}
+{"id": "jp-02871", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Unifynd Labs (U.LABS)", "location": "Mumbai", "min_experience_years": 8, "salary_lpa_max": null}}
+{"id": "jp-02872", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Tata AIA Life Insurance", "location": "Jaipur", "min_experience_years": 10, "salary_lpa_max": 30}}
+{"id": "jp-02873", "output": {"role_category": "operations", "work_mode": "remote", "company": "Alliance Recruitment Agency", "location": "Ahmedabad", "min_experience_years": 0, "salary_lpa_max": 6.5}}
+{"id": "jp-02874", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Sanofi", "location": "Hyderabad", "min_experience_years": null, "salary_lpa_max": 16.5}}
+{"id": "jp-02875", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "NielsenIQ", "location": "Pune", "min_experience_years": 8, "salary_lpa_max": null}}
+{"id": "jp-02876", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "IQ-EQ", "location": null, "min_experience_years": 2, "salary_lpa_max": 14}}
+{"id": "jp-02877", "output": {"role_category": "product", "work_mode": "remote", "company": null, "location": "Bengaluru", "min_experience_years": 1, "salary_lpa_max": null}}
+{"id": "jp-02878", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Accenture in India", "location": "Hyderabad", "min_experience_years": null, "salary_lpa_max": 17}}
+{"id": "jp-02879", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Reliance Industries Limited", "location": "Mumbai", "min_experience_years": 4, "salary_lpa_max": 19}}
+{"id": "jp-02880", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": null, "location": "Hyderabad", "min_experience_years": 3, "salary_lpa_max": 16}}
+{"id": "jp-02881", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Urban Company", "location": null, "min_experience_years": 4, "salary_lpa_max": 19.5}}
+{"id": "jp-02882", "output": {"role_category": "product", "work_mode": "remote", "company": "Genpact", "location": "Jaipur", "min_experience_years": null, "salary_lpa_max": 21}}
+{"id": "jp-02883", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "HCLTech", "location": null, "min_experience_years": 10, "salary_lpa_max": 30}}
+{"id": "jp-02884", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": null, "location": "Hyderabad", "min_experience_years": 10, "salary_lpa_max": 30}}
+{"id": "jp-02885", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Cognizant India", "location": "Ahmedabad", "min_experience_years": null, "salary_lpa_max": null}}
+{"id": "jp-02886", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Pactiv Evergreen Inc.", "location": "Nagpur", "min_experience_years": 10, "salary_lpa_max": 24}}
+{"id": "jp-02887", "output": {"role_category": "sales", "work_mode": "remote", "company": null, "location": "Hyderabad", "min_experience_years": 3, "salary_lpa_max": 17.5}}
+{"id": "jp-02888", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "BiteSpeed", "location": "Bengaluru", "min_experience_years": 5, "salary_lpa_max": 17.5}}
+{"id": "jp-02889", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Emeritus", "location": "Mumbai", "min_experience_years": null, "salary_lpa_max": 9.5}}
+{"id": "jp-02890", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "AB InBev APAC", "location": "Kolkata", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "jp-02891", "output": {"role_category": "marketing", "work_mode": null, "company": null, "location": "Hyderabad", "min_experience_years": 4, "salary_lpa_max": 17}}
+{"id": "jp-02892", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "Tech Mahindra", "location": "Chandigarh", "min_experience_years": 10, "salary_lpa_max": null}}
+{"id": "jp-02893", "output": {"role_category": "operations", "work_mode": "remote", "company": "PhonePe", "location": "Delhi", "min_experience_years": 8, "salary_lpa_max": 24}}
+{"id": "jp-02894", "output": {"role_category": "sales", "work_mode": "remote", "company": "Lenskart", "location": null, "min_experience_years": 0, "salary_lpa_max": 10}}
+{"id": "jp-02895", "output": {"role_category": "sales", "work_mode": "remote", "company": "Amazon", "location": null, "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "jp-02896", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Agratas – A Tata Enterprise", "location": "Gurugram", "min_experience_years": 4, "salary_lpa_max": 14.5}}
+{"id": "jp-02897", "output": {"role_category": "data_ai", "work_mode": null, "company": "Groww", "location": "Kochi", "min_experience_years": 10, "salary_lpa_max": 45}}
+{"id": "jp-02898", "output": {"role_category": "marketing", "work_mode": "remote", "company": "United HR Solutions Pvt. Ltd.", "location": "Mumbai", "min_experience_years": null, "salary_lpa_max": null}}
+{"id": "jp-02899", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Ranosys", "location": "Jaipur", "min_experience_years": 4, "salary_lpa_max": 24.5}}
+{"id": "jp-02900", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": null, "salary_lpa_max": 12}}
+{"id": "jp-02901", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Senso Vision", "location": "Bengaluru", "min_experience_years": null, "salary_lpa_max": 14}}
+{"id": "jp-02902", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "RiskInsight Consulting Pvt Ltd.", "location": "Bengaluru", "min_experience_years": null, "salary_lpa_max": 13}}
+{"id": "jp-02903", "output": {"role_category": "marketing", "work_mode": "remote", "company": "EY", "location": "Delhi", "min_experience_years": null, "salary_lpa_max": 14}}
+{"id": "jp-02904", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Century Plyboards (I) Limited", "location": "Bengaluru", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "jp-02905", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Forbes Advisor", "location": "Mumbai", "min_experience_years": 2, "salary_lpa_max": 10}}
+{"id": "jp-02906", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Delhivery", "location": "Bengaluru", "min_experience_years": 10, "salary_lpa_max": 24}}
+{"id": "jp-02907", "output": {"role_category": "design", "work_mode": "hybrid", "company": null, "location": "Vadodara", "min_experience_years": 10, "salary_lpa_max": 34}}
+{"id": "jp-02908", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "NXP Semiconductors", "location": "Pune", "min_experience_years": null, "salary_lpa_max": 13.5}}
+{"id": "jp-02909", "output": {"role_category": "design", "work_mode": "hybrid", "company": null, "location": "Ahmedabad", "min_experience_years": 5, "salary_lpa_max": 23.5}}
+{"id": "jp-02910", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "KPMG India", "location": "Pune", "min_experience_years": 1, "salary_lpa_max": 14}}
+{"id": "jp-02911", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "One Story", "location": null, "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "jp-02912", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Zepto", "location": "Ahmedabad", "min_experience_years": 5, "salary_lpa_max": 18.5}}
+{"id": "jp-02913", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Capgemini India", "location": "Kochi", "min_experience_years": 0, "salary_lpa_max": 17}}
+{"id": "jp-02914", "output": {"role_category": "design", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 8, "salary_lpa_max": null}}
+{"id": "jp-02915", "output": {"role_category": "design", "work_mode": null, "company": "Shiprocket", "location": "Chennai", "min_experience_years": 6, "salary_lpa_max": 22.5}}
+{"id": "jp-02916", "output": {"role_category": "design", "work_mode": "onsite", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 5, "salary_lpa_max": 22}}
+{"id": "jp-02917", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Toast", "location": "Chennai", "min_experience_years": 3, "salary_lpa_max": 10.5}}
+{"id": "jp-02918", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Postman", "location": "Mumbai", "min_experience_years": 8, "salary_lpa_max": 34}}
+{"id": "jp-02919", "output": {"role_category": "sales", "work_mode": "onsite", "company": "PolicyBazaar", "location": "Coimbatore", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "jp-02920", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Moglix", "location": "Noida", "min_experience_years": 2, "salary_lpa_max": 13}}
+{"id": "jp-02921", "output": {"role_category": "marketing", "work_mode": "remote", "company": "CRED", "location": "Gurugram", "min_experience_years": 0, "salary_lpa_max": 13.5}}
+{"id": "jp-02922", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Exponent Energy", "location": "Chennai", "min_experience_years": 4, "salary_lpa_max": 13.5}}
+{"id": "jp-02923", "output": {"role_category": "product", "work_mode": "remote", "company": "Zepto", "location": "Kolkata", "min_experience_years": 6, "salary_lpa_max": 37}}
+{"id": "jp-02924", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Reliance Retail", "location": "Mumbai", "min_experience_years": 1, "salary_lpa_max": null}}
+{"id": "jp-02925", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "AxureOne", "location": null, "min_experience_years": 0, "salary_lpa_max": 6}}
+{"id": "jp-02926", "output": {"role_category": "design", "work_mode": "onsite", "company": null, "location": "Pune", "min_experience_years": 0, "salary_lpa_max": 12}}
+{"id": "jp-02927", "output": {"role_category": "sales", "work_mode": "remote", "company": "Accenture in India", "location": null, "min_experience_years": 10, "salary_lpa_max": 32}}
+{"id": "jp-02928", "output": {"role_category": "product", "work_mode": "remote", "company": "Garden City Games", "location": null, "min_experience_years": 2, "salary_lpa_max": 16.5}}
+{"id": "jp-02929", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Standard Chartered India", "location": "Mumbai", "min_experience_years": 2, "salary_lpa_max": 13}}
+{"id": "jp-02930", "output": {"role_category": "sales", "work_mode": "hybrid", "company": "Standard Chartered India", "location": "Kolkata", "min_experience_years": 4, "salary_lpa_max": 17.5}}
+{"id": "jp-02931", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Sony Research India", "location": "Bengaluru", "min_experience_years": 2, "salary_lpa_max": 13.5}}
+{"id": "jp-02932", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "EXL", "location": "Ahmedabad", "min_experience_years": 6, "salary_lpa_max": 21.5}}
+{"id": "jp-02933", "output": {"role_category": "design", "work_mode": "remote", "company": "Justo RealFintech Ltd", "location": null, "min_experience_years": 2, "salary_lpa_max": 11.5}}
+{"id": "jp-02934", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "PwC Acceleration Center India", "location": "Bengaluru", "min_experience_years": 0, "salary_lpa_max": 18}}
+{"id": "jp-02935", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Groww", "location": "Indore", "min_experience_years": 0, "salary_lpa_max": 12.5}}
+{"id": "jp-02936", "output": {"role_category": "marketing", "work_mode": null, "company": null, "location": "Delhi", "min_experience_years": 1, "salary_lpa_max": 11.5}}
+{"id": "jp-02937", "output": {"role_category": "product", "work_mode": "onsite", "company": null, "location": "Mumbai", "min_experience_years": 8, "salary_lpa_max": 40.5}}
+{"id": "jp-02938", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "Myntra", "location": "Coimbatore", "min_experience_years": 3, "salary_lpa_max": 15.5}}
+{"id": "jp-02939", "output": {"role_category": "product", "work_mode": "remote", "company": "Align Technology", "location": null, "min_experience_years": 0, "salary_lpa_max": 16}}
+{"id": "jp-02940", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Goldman Sachs", "location": "Bengaluru", "min_experience_years": 4, "salary_lpa_max": 23}}
+{"id": "jp-02941", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Precision Garage Door Service", "location": "Ahmedabad", "min_experience_years": 5, "salary_lpa_max": 14}}
+{"id": "jp-02942", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Niva Bupa Health Insurance", "location": null, "min_experience_years": null, "salary_lpa_max": null}}
+{"id": "jp-02943", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": null, "min_experience_years": 6, "salary_lpa_max": 24}}
+{"id": "jp-02944", "output": {"role_category": "operations", "work_mode": "onsite", "company": "PepsiCo", "location": "Hyderabad", "min_experience_years": 4, "salary_lpa_max": 12}}
+{"id": "jp-02945", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "360 ONE", "location": "Mumbai", "min_experience_years": 6, "salary_lpa_max": 23}}
+{"id": "jp-02946", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Reliance Retail", "location": "Delhi", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "jp-02947", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Tamasha.live", "location": null, "min_experience_years": 4, "salary_lpa_max": 24.5}}
+{"id": "jp-02948", "output": {"role_category": "sales", "work_mode": "onsite", "company": "Airtribe", "location": "Bengaluru", "min_experience_years": 2, "salary_lpa_max": 10.5}}
+{"id": "jp-02949", "output": {"role_category": "software_engineering", "work_mode": "hybrid", "company": "1Kosmos", "location": "Mumbai", "min_experience_years": 10, "salary_lpa_max": 41.5}}
+{"id": "jp-02950", "output": {"role_category": "product", "work_mode": "onsite", "company": "SVKM's Narsee Monjee Institute of Management Studies (NMIMS)", "location": "Mumbai", "min_experience_years": 8, "salary_lpa_max": 44.5}}
+{"id": "jp-02951", "output": {"role_category": "product", "work_mode": "onsite", "company": "Marriott International", "location": "Kolkata", "min_experience_years": 1, "salary_lpa_max": 15.5}}
+{"id": "jp-02952", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "TELUS Digital AI Data Solutions", "location": null, "min_experience_years": 8, "salary_lpa_max": 40}}
+{"id": "jp-02953", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Adani Realty", "location": null, "min_experience_years": 4, "salary_lpa_max": 14}}
+{"id": "jp-02954", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": null, "location": null, "min_experience_years": 8, "salary_lpa_max": 26.5}}
+{"id": "jp-02955", "output": {"role_category": "product", "work_mode": "onsite", "company": "Servify", "location": "Mumbai", "min_experience_years": 2, "salary_lpa_max": 19}}
+{"id": "jp-02956", "output": {"role_category": "product", "work_mode": "onsite", "company": "Adani Digital Labs", "location": "Ahmedabad", "min_experience_years": 6, "salary_lpa_max": 37.5}}
+{"id": "jp-02957", "output": {"role_category": "design", "work_mode": "hybrid", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 8, "salary_lpa_max": 32}}
+{"id": "jp-02958", "output": {"role_category": "software_engineering", "work_mode": "remote", "company": "Turing", "location": "Kolkata", "min_experience_years": 3, "salary_lpa_max": 21}}
+{"id": "jp-02959", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "TraviYo", "location": "Noida", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "jp-02960", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "CodiFi", "location": "Chennai", "min_experience_years": 10, "salary_lpa_max": 28}}
+{"id": "jp-02961", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "84.51˚", "location": null, "min_experience_years": 4, "salary_lpa_max": 17.5}}
+{"id": "jp-02962", "output": {"role_category": "product", "work_mode": "hybrid", "company": "IDFC FIRST Bank", "location": "Kolkata", "min_experience_years": 1, "salary_lpa_max": 18.5}}
+{"id": "jp-02963", "output": {"role_category": "finance_hr", "work_mode": "remote", "company": "Confidential Jobs", "location": null, "min_experience_years": 10, "salary_lpa_max": null}}
+{"id": "jp-02964", "output": {"role_category": "product", "work_mode": "onsite", "company": "Coforge", "location": "Mumbai", "min_experience_years": 4, "salary_lpa_max": 29}}
+{"id": "jp-02965", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "VGreen Technology Solutions (VGreenTEK)", "location": "Kochi", "min_experience_years": 1, "salary_lpa_max": 15.5}}
+{"id": "jp-02966", "output": {"role_category": "operations", "work_mode": "onsite", "company": "Inchcape Shipping Services", "location": "Mumbai", "min_experience_years": 4, "salary_lpa_max": 14.5}}
+{"id": "jp-02967", "output": {"role_category": "sales", "work_mode": "remote", "company": "Adani Ports and SEZ", "location": null, "min_experience_years": 3, "salary_lpa_max": null}}
+{"id": "jp-02968", "output": {"role_category": "finance_hr", "work_mode": "hybrid", "company": "Adani Power", "location": "Ahmedabad", "min_experience_years": 1, "salary_lpa_max": 12.5}}
+{"id": "jp-02969", "output": {"role_category": "marketing", "work_mode": "hybrid", "company": "Hyatt Regency", "location": "Gurugram", "min_experience_years": 4, "salary_lpa_max": 14}}
+{"id": "jp-02970", "output": {"role_category": "operations", "work_mode": null, "company": "Randstad Enterprise", "location": "Hyderabad", "min_experience_years": 3, "salary_lpa_max": 9.5}}
+{"id": "jp-02971", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "MongoDB", "location": "Gurugram", "min_experience_years": null, "salary_lpa_max": 14.5}}
+{"id": "jp-02972", "output": {"role_category": "software_engineering", "work_mode": null, "company": null, "location": "Mumbai", "min_experience_years": null, "salary_lpa_max": 12}}
+{"id": "jp-02973", "output": {"role_category": "design", "work_mode": null, "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 4, "salary_lpa_max": null}}
+{"id": "jp-02974", "output": {"role_category": "software_engineering", "work_mode": "onsite", "company": "BrowserStack", "location": "Nagpur", "min_experience_years": 3, "salary_lpa_max": 17}}
+{"id": "jp-02975", "output": {"role_category": "finance_hr", "work_mode": null, "company": "PAR Technology", "location": "Jaipur", "min_experience_years": 10, "salary_lpa_max": 30}}
+{"id": "jp-02976", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Personnel Search Services Group", "location": "Mumbai", "min_experience_years": 10, "salary_lpa_max": 48}}
+{"id": "jp-02977", "output": {"role_category": "product", "work_mode": "hybrid", "company": null, "location": "Gurugram", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "jp-02978", "output": {"role_category": "data_ai", "work_mode": "remote", "company": "HCLTech", "location": "Chennai", "min_experience_years": null, "salary_lpa_max": 12.5}}
+{"id": "jp-02979", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "VIHU", "location": "Bengaluru", "min_experience_years": 4, "salary_lpa_max": 17.5}}
+{"id": "jp-02980", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "OmniReach", "location": "Bengaluru", "min_experience_years": 2, "salary_lpa_max": 18}}
+{"id": "jp-02981", "output": {"role_category": "design", "work_mode": null, "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 1, "salary_lpa_max": 12.5}}
+{"id": "jp-02982", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "The Value Maximizer", "location": "Hyderabad", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "jp-02983", "output": {"role_category": "design", "work_mode": "remote", "company": "Justo RealFintech Ltd", "location": null, "min_experience_years": 10, "salary_lpa_max": 34}}
+{"id": "jp-02984", "output": {"role_category": "design", "work_mode": "onsite", "company": "Justo RealFintech Ltd", "location": "Pune", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "jp-02985", "output": {"role_category": "product", "work_mode": "remote", "company": "Micron Technology", "location": null, "min_experience_years": 4, "salary_lpa_max": 28.5}}
+{"id": "jp-02986", "output": {"role_category": "marketing", "work_mode": "onsite", "company": "Virtusa", "location": "Chennai", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "jp-02987", "output": {"role_category": "operations", "work_mode": "hybrid", "company": "Adani Group", "location": "Ahmedabad", "min_experience_years": null, "salary_lpa_max": 8}}
+{"id": "jp-02988", "output": {"role_category": "product", "work_mode": "hybrid", "company": "Croma", "location": "Mumbai", "min_experience_years": 0, "salary_lpa_max": 20}}
+{"id": "jp-02989", "output": {"role_category": "sales", "work_mode": null, "company": "BrowserStack", "location": "Chandigarh", "min_experience_years": 10, "salary_lpa_max": null}}
+{"id": "jp-02990", "output": {"role_category": "operations", "work_mode": "remote", "company": "IAssess Consultants LLP", "location": "Mumbai", "min_experience_years": 8, "salary_lpa_max": 20}}
+{"id": "jp-02991", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "The Value Maximizer", "location": "Kochi", "min_experience_years": 3, "salary_lpa_max": 18.5}}
+{"id": "jp-02992", "output": {"role_category": "data_ai", "work_mode": "onsite", "company": "Wipro", "location": "Indore", "min_experience_years": 5, "salary_lpa_max": null}}
+{"id": "jp-02993", "output": {"role_category": "finance_hr", "work_mode": "onsite", "company": "Shine.com", "location": "Delhi", "min_experience_years": 2, "salary_lpa_max": 11}}
+{"id": "jp-02994", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "Versatile Commerce", "location": "Hyderabad", "min_experience_years": 4, "salary_lpa_max": 22}}
+{"id": "jp-02995", "output": {"role_category": "sales", "work_mode": "remote", "company": "Sanskara Hearing Solutions", "location": "Kochi", "min_experience_years": 2, "salary_lpa_max": null}}
+{"id": "jp-02996", "output": {"role_category": "marketing", "work_mode": "onsite", "company": null, "location": "Nagpur", "min_experience_years": 0, "salary_lpa_max": 11}}
+{"id": "jp-02997", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "CDSpace", "location": "Bengaluru", "min_experience_years": 0, "salary_lpa_max": null}}
+{"id": "jp-02998", "output": {"role_category": "design", "work_mode": "remote", "company": "PhysicsWallah", "location": "Bengaluru", "min_experience_years": 6, "salary_lpa_max": 23.5}}
+{"id": "jp-02999", "output": {"role_category": "data_ai", "work_mode": "hybrid", "company": "ERIC Robotics", "location": "Pune", "min_experience_years": 1, "salary_lpa_max": 14}}
+{"id": "jp-03000", "output": {"role_category": "design", "work_mode": "onsite", "company": "Justo RealFintech Ltd", "location": null, "min_experience_years": 1, "salary_lpa_max": 10.5}}

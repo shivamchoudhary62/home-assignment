@@ -1,0 +1,10 @@
+Saffron Logistics LLP
+Payslip for the month of November 2026
+Employee Name: Arjun Patel
+Employee ID: E5467
+Earnings: Basic 69,150 | HRA 27,660 | Other 41,490
+Gross Earnings: Rs 1,38,300
+Total Deductions: Rs 18,300
+Net Pay: Rs 1,20,000
+Pay Date: 30/11/2026
+Bank A/c: XXXXXX7298

@@ -1,0 +1,1158 @@
+{
+  "n": 200,
+  "field_precision": 0.9225,
+  "field_recall": 0.8626,
+  "field_f1": 0.8916,
+  "exact_match": 0.575,
+  "per_field_accuracy": {
+    "role_category": 0.685,
+    "work_mode": 0.89,
+    "company": 0.91,
+    "location": 0.93,
+    "min_experience_years": 0.91,
+    "salary_lpa_max": 0.89
+  },
+  "valid_json": 0.935,
+  "schema_valid": 0.265,
+  "errors": [
+    {
+      "id": "jp-00772",
+      "input": "Everfern Logistics LLP is looking for a Customer Support Lead.\nEverfern Logistics LLP is hiring! Hamari team tezi se grow kar rahi hai. Our products are used in more than 200 cities. Culture is open, feedback-driven and fun.\nHQ is in Bengaluru; this role sits in our Chandigarh office. Hafte mein 2 din office, baaki ghar se.\nResponsibilities:\n- Work closely with cross-functional teams.\n- Drive quality and timely execution.\n- Report weekly progress to the leadership team.\n- Team ke saath milke targets achieve karna.\n- Mentor junior team members.\n- Own end-to-end delivery of key projects.\nRequirements:\n- Skills: SLAs, last-mile delivery, Excel, vendor management, inventory.\n- Comfortable with ambiguity and fast change.\n- Exp: 8-13 yrs.\nFixed salary of 17 LPA. This role reports to our co-founder.\nPerks:\n- Laptop provided.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00961",
+      "input": "NLP Engineer chahiye Jugnu Solutions mein!\nJugnu Solutions is a fast-growing startup building products for small businesses across India. Our products are used in more than 200 cities. We believe in ownership and clear writing.\nWork mode: Remote.\nResponsibilities:\n- Mentor junior team members.\n- Prepare clear documentation and reports.\n- Report weekly progress to the leadership team.\n- Improve processes and track metrics.\n- Handle 2-3 projects at the same time.\nRequirements:\n- Must know: PyTorch, Tableau.\n- Achhi communication skills honi chahiye.\n- Bachelor's degree in a relevant field.\n- Attention to detail is a must.\n- At least 8 years of hands-on experience.\nSalary: Rs 18 LPA to Rs 21 LPA. You will work with a team of 8 people.\nPerks:\n- Interview: 2 rounds.\n- Annual learning budget of Rs 50,000.\n- Laptop provided.\n- ESOPs for early team members.\nInterested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-01123",
+      "input": "Hiring: Operations Manager. We are a well-funded Series B startup in the fintech space.  HQ is in Kolkata; this role sits in our Delhi office. Hybrid: 3 days office, 2 days WFH. What you'll do: Report weekly progress to the leadership team. Mentor junior team members. Work closely with cross-functional teams. Drive quality and timely execution. Team ke saath milke targets achieve karna. Improve processes and track metrics. Tech/skills: inventory, process improvement, vendor management, last-mile delivery. Should be able to work with deadlines. Bachelor's degree in a relevant field. Attention to detail is a must. Freshers welcome. You will join a pod of 8 engineers, designers and PMs. Walk-in interviews on Saturday, 10 AM to 1 PM. Interview: 2 rounds. Immediate joiners preferred.",
+      "wrong_fields": {
+        "min_experience_years": {
+          "gold": 0,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00330",
+      "input": "Job opening - Customer Support Lead | Tarang Systems LLP Tarang Systems LLP is a fast-growing startup building products for small businesses across India. Hamari team chhoti hai par impact bada hai. Office Indore mein hai. Hybrid working, office twice a week. What you'll do: Handle 2-3 projects at the same time. Drive quality and timely execution. Mentor junior team members. Report weekly progress to the leadership team. Must know: process improvement, inventory, SLAs. Attention to detail is a must. Bachelor's degree in a relevant field. B.Tech/MCA preferred but not mandatory. You have 10-12 years of relevant experience. Salary range 22 - 32 LPA. You will join a pod of 4 engineers, designers and PMs. ESOPs for early team members. DM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00628",
+      "input": "Everfern Software LLP is looking for a Content Marketing Lead. Everfern Software LLP is hiring! Hamari team tezi se grow kar rahi hai. Culture is open, feedback-driven and fun. We raised our last round from top investors. Fully remote role. What you'll do: Work closely with cross-functional teams. Team ke saath milke targets achieve karna. Own end-to-end delivery of key projects. Prepare clear documentation and reports. Must know: analytics, content strategy, email marketing, Google Ads. Should be able to work with deadlines. Local language knowledge is a plus. Achhi communication skills honi chahiye. 3+ yrs experience zaroori hai. Compensation: as per industry standards. Annual learning budget of Rs 50,000. Share your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "product"
+        }
+      }
+    },
+    {
+      "id": "jp-00481",
+      "input": "Job opening - Full Stack Developer We are a well-funded Series B startup in the fintech space.  HQ is in Ahmedabad; this role sits in our Mumbai office. Work mode: On-site. What you'll do: Mentor junior team members. Drive quality and timely execution. Prepare clear documentation and reports. Work closely with cross-functional teams. Handle 2-3 projects at the same time. Must know: React, Kubernetes, Node.js, microservices. Local language knowledge is a plus. At least 10 years of hands-on experience. 23 se 29 lakh per annum. Flexible leave policy. ESOPs for early team members. Apply now!",
+      "wrong_fields": {
+        "salary_lpa_max": {
+          "gold": 29,
+          "pred": 23
+        }
+      }
+    },
+    {
+      "id": "jp-00793",
+      "input": "Hiring: Supply Chain Executive at Riverstone Analytics Inc. Riverstone Analytics Inc is a profitable company with clients in India and the Middle East. The team works in English and Hindi. We raised our last round from top investors. Office Indore mein hai. Work mode: On-site. What you'll do: Work closely with cross-functional teams. Own end-to-end delivery of key projects. Report weekly progress to the leadership team. Tech/skills: SOPs, vendor management, process improvement, last-mile delivery, SLAs. Good communication in English and Hindi. Graduate in any stream. Strong problem-solving skills. Minimum 6 years of experience required. Salary range 15 - 21 LPA. Flexible leave policy. Notice period: 30 days or less preferred. Apply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-01204",
+      "input": "Job opening - Talent Acquisition Specialist\nOur client, a leading consumer brand, is hiring. We raised our last round from top investors.\nOffice Delhi mein hai. Work mode: On-site.\nResponsibilities:\n- Talk to customers and understand their pain points.\n- Handle 2-3 projects at the same time.\n- Improve processes and track metrics.\n- Mentor junior team members.\n- Team ke saath milke targets achieve karna.\nRequirements:\n- Skills: financial modelling, recruitment, compliance, payroll, HRMS.\n- Good communication in English and Hindi.\n- Local language knowledge is a plus.\n- Experience: 12+ years.\nCTC: 23-26 LPA. Walk-in interviews on Saturday, 10 AM to 1 PM.\nPerks:\n- Health insurance for family.\nShare your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00782",
+      "input": "Job opening - UI/UX Designer | Indigo Byte Technologies Private Limited At Indigo Byte Technologies Private Limited, we are building the future of logistics for Bharat. Our products are used in more than 200 cities. Office Lucknow mein hai. Hafte mein 2 din office, baaki ghar se. What you'll do: Prepare clear documentation and reports. Report weekly progress to the leadership team. Handle 2-3 projects at the same time. Skills: Figma, Adobe XD. Good communication in English and Hindi. Achhi communication skills honi chahiye. 4+ yrs experience zaroori hai. Salary range 12 - 15 LPA. You will work with a team of 8 people. Flexible leave policy. Annual learning budget of Rs 50,000. Interested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "design",
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-01129",
+      "input": "We're hiring a Digital Marketing Manager to join Quantra Labs Inc. Quantra Labs Inc helps lakhs of customers manage their money better.  Candidates must be based in Bhubaneswar. Fully remote role. What you'll do: Talk to customers and understand their pain points. Handle 2-3 projects at the same time. Drive quality and timely execution. Skills: SEO, Google Ads, content strategy, email marketing. Graduate in any stream. Bachelor's degree in a relevant field. Achhi communication skills honi chahiye. Exp: 3-6 yrs. Salary: Rs 10 LPA to Rs 16 LPA. Free lunch and snacks. Notice period: 30 days or less preferred. Interested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-00910",
+      "input": "We are looking for a Content Marketing Lead. We are a bootstrapped team of 12 people solving real problems. Hamari team chhoti hai par impact bada hai. Our products are used in more than 200 cities. Location: Gurugram. Flexible hybrid setup. What you'll do: Own end-to-end delivery of key projects. Drive quality and timely execution. Improve processes and track metrics. Report weekly progress to the leadership team. Skills: SEO, content strategy, Google Ads. Good communication in English and Hindi. Comfortable with ambiguity and fast change. 12 to 17 yrs exp in a similar role. Package up to 28 LPA. This role reports to our co-founder. Walk-in interviews on Saturday, 10 AM to 1 PM. Interview: 2 rounds. Annual learning budget of Rs 50,000. Free lunch and snacks. Interested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "hybrid",
+          "pred": null
+        },
+        "location": {
+          "gold": "Gurugram",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 12,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 28,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00921",
+      "input": "Job opening - Social Media Manager | Trikon Software Inc\nTrikon Software Inc helps lakhs of customers manage their money better. We ship fast and learn from customers every week. Hamari team chhoti hai par impact bada hai.\nCandidates must be based in Chandigarh. WFH permanently.\nResponsibilities:\n- Mentor junior team members.\n- Improve processes and track metrics.\n- Talk to customers and understand their pain points.\n- Own end-to-end delivery of key projects.\n- Team ke saath milke targets achieve karna.\n- Work closely with cross-functional teams.\nRequirements:\n- Must know: branding, email marketing.\n- Should be able to work with deadlines.\n- Good communication in English and Hindi.\n- 2+ yrs experience zaroori hai.\n7 se 12 lakh per annum. You will report to the Head of Marketing. Selection: 2 technical rounds + HR round.\nPerks:\n- Flexible leave policy.\n- Interview: 2 rounds.\nImmediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        },
+        "work_mode": {
+          "gold": "remote",
+          "pred": "hybrid"
+        }
+      }
+    },
+    {
+      "id": "jp-00655",
+      "input": "SEO Specialist chahiye Jugnu Health Private Limited mein! At Jugnu Health Private Limited, we are building the future of logistics for Bharat.  Candidates must be based in Mysuru. Fully remote role. What you'll do: Mentor junior team members. Drive quality and timely execution. Own end-to-end delivery of key projects. Prepare clear documentation and reports. Report weekly progress to the leadership team. Skills: analytics, email marketing. Local language knowledge is a plus. Should be able to work with deadlines. You have 5-10 years of relevant experience. 23 LPA tak ka package mil sakta hai. Selection: 2 technical rounds + HR round. Notice period: 30 days or less preferred. Health insurance for family. Interview: 2 rounds. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-00269",
+      "input": "Udaan Grid Labs Private Limited is looking for a Talent Acquisition Specialist.\nUdaan Grid Labs Private Limited helps lakhs of customers manage their money better. We ship fast and learn from customers every week. Our products are used in more than 200 cities.\nBased out of our Vadodara office. Work mode: On-site.\nResponsibilities:\n- Improve processes and track metrics.\n- Drive quality and timely execution.\n- Report weekly progress to the leadership team.\n- Prepare clear documentation and reports.\n- Talk to customers and understand their pain points.\nRequirements:\n- Must know: compliance, HRMS, recruitment, payroll.\n- Good communication in English and Hindi.\n- Achhi communication skills honi chahiye.\n- Comfortable with ambiguity and fast change.\n- 2 to 7 yrs exp in a similar role.\nSalary: Rs 7 LPA to Rs 12 LPA. You will work with a team of 4 people. Walk-in interviews on Saturday, 10 AM to 1 PM.\nPerks:\n- Free lunch and snacks.\nInterested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00457",
+      "input": "Hiring: Supply Chain Executive.\nWe are a well-funded Series B startup in the fintech space. Our customers include banks, retailers and D2C brands. We believe in ownership and clear writing.\nOffice Coimbatore mein hai. You will work from our office.\nResponsibilities:\n- Work closely with cross-functional teams.\n- Talk to customers and understand their pain points.\n- Mentor junior team members.\n- Team ke saath milke targets achieve karna.\nRequirements:\n- Aapko aana chahiye: vendor management, SLAs.\n- Achhi communication skills honi chahiye.\n- Attention to detail is a must.\n- Experience: 1+ years.\nSalary: best in industry. Walk-in interviews on Saturday, 10 AM to 1 PM.\nPerks:\n- Free lunch and snacks.\n- ESOPs for early team members.\n- Joining bonus available.\n- Annual learning budget of Rs 50,000.\nShare your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00572",
+      "input": "Hiring: UX Researcher at Tarang Mobility Inc. Tarang Mobility Inc is a fast-growing startup building products for small businesses across India. Culture is open, feedback-driven and fun. HQ is in New Delhi; this role sits in our Indore office. Full time, office se kaam (WFO). What you'll do: Talk to customers and understand their pain points. Own end-to-end delivery of key projects. Report weekly progress to the leadership team. Skills: design systems, wireframes. Good communication in English and Hindi. Local language knowledge is a plus. B.Tech/MCA preferred but not mandatory. Kam se kam 6 saal ka experience chahiye. 25 LPA tak ka package mil sakta hai. Flexible leave policy. ESOPs for early team members. DM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "design",
+          "pred": "product"
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": "hybrid"
+        }
+      }
+    },
+    {
+      "id": "jp-01265",
+      "input": "Job opening - Customer Support Lead | Riverstone Ventures LLP\nRiverstone Ventures LLP is hiring! Hamari team tezi se grow kar rahi hai. Our customers include banks, retailers and D2C brands. Culture is open, feedback-driven and fun.\nLocation: Bangalore. Work mode: Hybrid.\nResponsibilities:\n- Drive quality and timely execution.\n- Talk to customers and understand their pain points.\n- Handle 2-3 projects at the same time.\nRequirements:\n- Tech/skills: vendor management, last-mile delivery, SLAs, process improvement.\n- Comfortable with ambiguity and fast change.\n- Minimum 1 years of experience required.\n10 LPA fixed. You will work with a team of 6 people.\nPerks:\n- Notice period: 30 days or less preferred.\n- Interview: 2 rounds.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00573",
+      "input": "Job opening - Product Designer | Deccan Arc Digital Pvt. Ltd. At Deccan Arc Digital Pvt. Ltd., we are building the future of logistics for Bharat.  Job location - Chennai. Hybrid working, office twice a week. What you'll do: Report weekly progress to the leadership team. Team ke saath milke targets achieve karna. Improve processes and track metrics. Work closely with cross-functional teams. Prepare clear documentation and reports. Tech/skills: wireframes, Illustrator, user research, prototyping, design systems. Graduate in any stream. 1+ yrs experience zaroori hai. Compensation: as per industry standards. This role reports to our co-founder. Walk-in interviews on Saturday, 10 AM to 1 PM. Laptop provided. Notice period: 30 days or less preferred. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "design",
+          "pred": "product"
+        }
+      }
+    },
+    {
+      "id": "jp-00749",
+      "input": "Hiring: Digital Marketing Manager at Kalpa Edtech. Kalpa Edtech helps lakhs of customers manage their money better. Culture is open, feedback-driven and fun. WFH permanently. What you'll do: Handle 2-3 projects at the same time. Prepare clear documentation and reports. Talk to customers and understand their pain points. Team ke saath milke targets achieve karna. Drive quality and timely execution. Must know: email marketing, SEO, analytics, branding. Graduate in any stream. Comfortable with ambiguity and fast change. B.Tech/MCA preferred but not mandatory. At least 12 years of hands-on experience. You will report to the Head of Marketing. Walk-in interviews on Saturday, 10 AM to 1 PM. Laptop provided. Health insurance for family. Interview: 2 rounds. DM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-00169",
+      "input": "Hiring: Talent Acquisition Specialist at Coralbay Health Inc.\nAt Coralbay Health Inc, we are building the future of logistics for Bharat. We ship fast and learn from customers every week. The team works in English and Hindi.\nWork mode: Remote.\nResponsibilities:\n- Prepare clear documentation and reports.\n- Work closely with cross-functional teams.\n- Mentor junior team members.\nRequirements:\n- Aapko aana chahiye: recruitment, financial modelling.\n- Graduate in any stream.\n- B.Tech/MCA preferred but not mandatory.\n- Good communication in English and Hindi.\n- 3 to 5 yrs exp in a similar role.\nSalary: Rs 7 LPA to Rs 12 LPA.\nPerks:\n- Joining bonus available.\n- Flexible leave policy.\nApply now!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": "data_ai"
+        },
+        "company": {
+          "gold": "Coralbay Health Inc",
+          "pred": "Coralbay Health Inc."
+        }
+      }
+    },
+    {
+      "id": "jp-01044",
+      "input": "Hiring: UX Researcher at Kestrel Digital Inc.\nAt Kestrel Digital Inc, we are building the future of logistics for Bharat. The team works in English and Hindi.\nJob location - Noida. Daily office aana hoga.\nResponsibilities:\n- Drive quality and timely execution.\n- Improve processes and track metrics.\n- Team ke saath milke targets achieve karna.\n- Mentor junior team members.\n- Work closely with cross-functional teams.\n- Own end-to-end delivery of key projects.\nRequirements:\n- Skills: Illustrator, design systems, prototyping.\n- Good communication in English and Hindi.\n- Minimum 8 years of experience required.\nCTC upto ₹23 LPA (fixed + bonus). You will report to the Head of Design. Selection: 2 technical rounds + HR round.\nPerks:\n- ESOPs for early team members.\n- Free lunch and snacks.\n- Laptop provided.\nShare your resume with us.",
+      "wrong_fields": {
+        "company": {
+          "gold": "Kestrel Digital Inc",
+          "pred": "Kestrel Digital Inc."
+        }
+      }
+    },
+    {
+      "id": "jp-01115",
+      "input": "Digital Marketing Manager chahiye Zephyr Logistics mein! Zephyr Logistics is a profitable company with clients in India and the Middle East. We ship fast and learn from customers every week. Culture is open, feedback-driven and fun. Fully remote role. What you'll do: Drive quality and timely execution. Mentor junior team members. Report weekly progress to the leadership team. Aapko aana chahiye: content strategy, branding, SEO, Google Ads. Good communication in English and Hindi. Strong problem-solving skills. You have 4-9 years of relevant experience. CTC: 11-21 LPA. ESOPs for early team members. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-01612",
+      "input": "GenAI Engineer chahiye Kestrel Edtech Inc mein!\nKestrel Edtech Inc is hiring! Hamari team tezi se grow kar rahi hai. \nWFH permanently.\nResponsibilities:\n- Talk to customers and understand their pain points.\n- Improve processes and track metrics.\n- Team ke saath milke targets achieve karna.\n- Prepare clear documentation and reports.\n- Work closely with cross-functional teams.\nRequirements:\n- Skills: Spark, LLMs.\n- Strong problem-solving skills.\n- Kam se kam 3 saal ka experience chahiye.\nSalary: Rs 11 LPA to Rs 14 LPA. You will report to the Head of Data Ai.\nPerks:\n- Flexible leave policy.\n- Interview: 2 rounds.\n- Health insurance for family.\n- Annual learning budget of Rs 50,000.\nApply now!",
+      "wrong_fields": {
+        "work_mode": {
+          "gold": "remote",
+          "pred": "hybrid"
+        }
+      }
+    },
+    {
+      "id": "jp-01721",
+      "input": "We're hiring a Operations Manager to join Zephyr Ventures. Zephyr Ventures is a profitable company with clients in India and the Middle East. We raised our last round from top investors. Hamari team chhoti hai par impact bada hai. HQ is in Kolkata; this role sits in our Nagpur office. Flexible hybrid setup. What you'll do: Improve processes and track metrics. Work closely with cross-functional teams. Own end-to-end delivery of key projects. Report weekly progress to the leadership team. Must know: Excel, SOPs, inventory, SLAs. Comfortable with ambiguity and fast change. Good communication in English and Hindi. Freshers welcome. 14 LPA fixed. You will join a pod of 4 engineers, designers and PMs. Interview process mein 3 rounds honge. Laptop provided. Annual learning budget of Rs 50,000. Flexible leave policy. Notice period: 30 days or less preferred. Share your resume with us.",
+      "wrong_fields": {
+        "min_experience_years": {
+          "gold": 0,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00228",
+      "input": "Hiring: Supply Chain Executive at Quantra Foods. At Quantra Foods, we are building the future of logistics for Bharat.  Office Mumbai mein hai. Work mode: Hybrid. What you'll do: Handle 2-3 projects at the same time. Prepare clear documentation and reports. Drive quality and timely execution. Improve processes and track metrics. Skills: vendor management, Excel, SLAs, process improvement. Bachelor's degree in a relevant field. Kam se kam 1 saal ka experience chahiye. ₹5-7 LPA + variable. You will join a pod of 12 engineers, designers and PMs. Hiring process: screening call, assignment, final interview. Interview: 2 rounds. ESOPs for early team members. Apply now!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00040",
+      "input": "We're hiring a Social Media Manager to join Zephyr Labs Pvt. Ltd..\nZephyr Labs Pvt. Ltd. is hiring! Hamari team tezi se grow kar rahi hai. Hamari team chhoti hai par impact bada hai.\nOffice Jaipur mein hai. Flexible hybrid setup.\nResponsibilities:\n- Team ke saath milke targets achieve karna.\n- Improve processes and track metrics.\n- Drive quality and timely execution.\n- Own end-to-end delivery of key projects.\n- Handle 2-3 projects at the same time.\n- Mentor junior team members.\nRequirements:\n- Skills: Google Ads, branding, analytics, Meta Ads, SEO.\n- Should be able to work with deadlines.\n- Achhi communication skills honi chahiye.\n₹5-8 LPA + variable. This role reports to our co-founder.\nPerks:\n- Flexible leave policy.\nShare your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-00549",
+      "input": "We are looking for a Associate Product Manager.\nOur client, a leading consumer brand, is hiring. Our products are used in more than 200 cities.\nLocation: Jaipur. Onsite role.\nResponsibilities:\n- Prepare clear documentation and reports.\n- Own end-to-end delivery of key projects.\n- Improve processes and track metrics.\n- Team ke saath milke targets achieve karna.\nRequirements:\n- Aapko aana chahiye: roadmaps, user research, stakeholder management, Jira.\n- Achhi communication skills honi chahiye.\n- You have 1-3 years of relevant experience.\n13 se 18 lakh per annum. You will work with a team of 12 people.\nPerks:\n- Free lunch and snacks.\n- Laptop provided.\nApply now!",
+      "wrong_fields": {
+        "salary_lpa_max": {
+          "gold": 18,
+          "pred": 13
+        }
+      }
+    },
+    {
+      "id": "jp-01762",
+      "input": "Hiring: Computer Vision Engineer at Saffron Software Private Limited. Saffron Software Private Limited is a profitable company with clients in India and the Middle East. Hamari team chhoti hai par impact bada hai. Office Bengaluru mein hai. Work mode: On-site. What you'll do: Team ke saath milke targets achieve karna. Prepare clear documentation and reports. Work closely with cross-functional teams. Own end-to-end delivery of key projects. Report weekly progress to the leadership team. Aapko aana chahiye: statistics, Spark, SQL. Local language knowledge is a plus. Bachelor's degree in a relevant field. Strong problem-solving skills. At least 6 years of hands-on experience. 26 LPA tak ka package mil sakta hai. You will join a pod of 12 engineers, designers and PMs. Notice period: 30 days or less preferred. Interview: 2 rounds. Apply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": null
+        },
+        "company": {
+          "gold": "Saffron Software Private Limited",
+          "pred": null
+        },
+        "location": {
+          "gold": "Bengaluru",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 6,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 26,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00562",
+      "input": "Hiring: SEO Specialist at Udaan Grid Systems Pvt Ltd. Udaan Grid Systems Pvt Ltd works with D2C brands to scale their online business.  Office Pune mein hai. Flexible hybrid setup. What you'll do: Work closely with cross-functional teams. Talk to customers and understand their pain points. Own end-to-end delivery of key projects. Aapko aana chahiye: SEO, branding. Good communication in English and Hindi. Bachelor's degree in a relevant field. Graduate in any stream. Experience: 2+ years. Package up to 12 LPA. Notice period: 30 days or less preferred. Free lunch and snacks. Laptop provided. ESOPs for early team members. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-00547",
+      "input": "NLP Engineer chahiye Orbitline Solutions Pvt Ltd mein!\nOrbitline Solutions Pvt Ltd works with D2C brands to scale their online business. \nHafte mein 2 din office, baaki ghar se.\nResponsibilities:\n- Prepare clear documentation and reports.\n- Improve processes and track metrics.\n- Report weekly progress to the leadership team.\nRequirements:\n- Must know: PyTorch, Spark, Tableau.\n- Local language knowledge is a plus.\n- Graduate in any stream.\n- 4 to 6 yrs exp in a similar role.\nSalary range 14 - 20 LPA. You will work with a team of 12 people.\nPerks:\n- ESOPs for early team members.\n- Annual learning budget of Rs 50,000.\n- Health insurance for family.\n- Notice period: 30 days or less preferred.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": "software_engineering"
+        },
+        "location": {
+          "gold": null,
+          "pred": "India"
+        }
+      }
+    },
+    {
+      "id": "jp-01674",
+      "input": "Job opening - SEO Specialist | Halcyon Systems Inc Halcyon Systems Inc helps lakhs of customers manage their money better.  Hybrid working, office twice a week. What you'll do: Improve processes and track metrics. Prepare clear documentation and reports. Team ke saath milke targets achieve karna. Drive quality and timely execution. Must know: email marketing, SEO, Google Ads. Strong problem-solving skills. Bachelor's degree in a relevant field. At least 3 years of hands-on experience. Package up to 17 LPA. This role reports to our co-founder. Selection: 2 technical rounds + HR round. Health insurance for family. Notice period: 30 days or less preferred. Apply now!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-00538",
+      "input": "We're hiring a ML Engineer to join Jugnu Software Inc. Jugnu Software Inc is a fast-growing startup building products for small businesses across India.  Office Noida mein hai. This is a work-from-office role, 5 days a week. What you'll do: Talk to customers and understand their pain points. Own end-to-end delivery of key projects. Work closely with cross-functional teams. Mentor junior team members. Skills: Tableau, Spark, Python. Strong problem-solving skills. Salary: Rs 7 LPA to Rs 15 LPA. Walk-in interviews on Saturday, 10 AM to 1 PM. Annual learning budget of Rs 50,000. Free lunch and snacks. Joining bonus available. Interested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00356",
+      "input": "We're hiring a Backend Developer to join Quantra Ventures. Quantra Ventures is hiring! Hamari team tezi se grow kar rahi hai. We believe in ownership and clear writing. Based out of our Noida office. Flexible hybrid setup. What you'll do: Work closely with cross-functional teams. Prepare clear documentation and reports. Improve processes and track metrics. Drive quality and timely execution. Team ke saath milke targets achieve karna. Report weekly progress to the leadership team. Skills: Go, microservices, React, Node.js, AWS. Graduate in any stream. Local language knowledge is a plus. Fresher candidates bhi apply kar sakte hain. 7 se 17 lakh per annum. You will work with a team of 8 people. ESOPs for early team members. Free lunch and snacks. Share your resume with us.",
+      "wrong_fields": {
+        "min_experience_years": {
+          "gold": 0,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 17,
+          "pred": 7
+        }
+      }
+    },
+    {
+      "id": "jp-01099",
+      "input": "Job opening - Data Scientist\nWe are a bootstrapped team of 12 people solving real problems. Hamari team chhoti hai par impact bada hai.\nBased out of our Nagpur office. Full time, office se kaam (WFO).\nResponsibilities:\n- Report weekly progress to the leadership team.\n- Work closely with cross-functional teams.\n- Own end-to-end delivery of key projects.\n- Talk to customers and understand their pain points.\n- Drive quality and timely execution.\nRequirements:\n- Skills: Python, statistics, Spark.\n- Good communication in English and Hindi.\n- Local language knowledge is a plus.\n- Bachelor's degree in a relevant field.\n- 10 to 14 yrs exp in a similar role.\n27 se 32 lakh per annum. You will work with a team of 8 people. Interview process mein 3 rounds honge.\nPerks:\n- Joining bonus available.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "company": {
+          "gold": null,
+          "pred": "Hamari team"
+        }
+      }
+    },
+    {
+      "id": "jp-01450",
+      "input": "Job opening - NLP Engineer | Kestrel Technologies Pvt Ltd\nKestrel Technologies Pvt Ltd is a profitable company with clients in India and the Middle East. \nJob location - Jaipur. Hybrid working, office twice a week.\nResponsibilities:\n- Talk to customers and understand their pain points.\n- Handle 2-3 projects at the same time.\n- Report weekly progress to the leadership team.\nRequirements:\n- Must know: Power BI, Tableau, PyTorch.\n- Good communication in English and Hindi.\n- Graduate in any stream.\n- Kam se kam 4 saal ka experience chahiye.\n₹14-22 LPA + variable.\nPerks:\n- Flexible leave policy.\n- Annual learning budget of Rs 50,000.\nApply now!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-01517",
+      "input": "Hiring: Performance Marketer. We are a bootstrapped team of 150 people solving real problems.  HQ is in Thiruvananthapuram; this role sits in our Ahmedabad office. You will work from our office. What you'll do: Drive quality and timely execution. Mentor junior team members. Talk to customers and understand their pain points. Team ke saath milke targets achieve karna. Skills: SEO, Google Ads, content strategy, branding, email marketing. Graduate in any stream. 2+ yrs experience zaroori hai. Fixed salary of 10 LPA. Flexible leave policy. ESOPs for early team members. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": "remote"
+        },
+        "company": {
+          "gold": null,
+          "pred": "Hiring: Performance Marketer"
+        }
+      }
+    },
+    {
+      "id": "jp-00849",
+      "input": "We're hiring a SDE-2 to join Vayu Labs Pvt Ltd.\nVayu Labs Pvt Ltd is hiring! Hamari team tezi se grow kar rahi hai. Our products are used in more than 200 cities.\nRemote-first team, work from anywhere in India.\nResponsibilities:\n- Drive quality and timely execution.\n- Mentor junior team members.\n- Talk to customers and understand their pain points.\n- Own end-to-end delivery of key projects.\nRequirements:\n- Aapko aana chahiye: Java, Node.js, Kubernetes, Docker, React.\n- Good communication in English and Hindi.\n- Bachelor's degree in a relevant field.\n- 2 to 7 yrs exp in a similar role.\nSalary: ₹10,00,000 - ₹13,00,000 per annum. Selection: 2 technical rounds + HR round.\nPerks:\n- Free lunch and snacks.\nImmediate joiners preferred.",
+      "wrong_fields": {
+        "salary_lpa_max": {
+          "gold": 13,
+          "pred": 1300000
+        }
+      }
+    },
+    {
+      "id": "jp-00978",
+      "input": "Saffron Mobility is looking for a GenAI Engineer. Saffron Mobility works with D2C brands to scale their online business.  Job location - Coimbatore. Work mode: On-site. What you'll do: Improve processes and track metrics. Talk to customers and understand their pain points. Own end-to-end delivery of key projects. Tech/skills: Python, statistics, scikit-learn. B.Tech/MCA preferred but not mandatory. Achhi communication skills honi chahiye. Bachelor's degree in a relevant field. 3+ yrs experience zaroori hai. Pay: 12.5L - 20.5L per annum. You will join a pod of 4 engineers, designers and PMs. Selection: 2 technical rounds + HR round. ESOPs for early team members. Joining bonus available. Flexible leave policy. Share your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": null
+        },
+        "company": {
+          "gold": "Saffron Mobility",
+          "pred": null
+        },
+        "location": {
+          "gold": "Coimbatore",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 3,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 20.5,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-01426",
+      "input": "Group Product Manager chahiye!\nWe are a well-funded Series B startup in the fintech space. Hamari team chhoti hai par impact bada hai.\nBased out of our Indore office. Hafte mein 2 din office, baaki ghar se.\nResponsibilities:\n- Mentor junior team members.\n- Prepare clear documentation and reports.\n- Improve processes and track metrics.\n- Handle 2-3 projects at the same time.\nRequirements:\n- Aapko aana chahiye: roadmaps, SQL, user research.\n- Should be able to work with deadlines.\n- Local language knowledge is a plus.\n- Strong problem-solving skills.\n- You have 8-11 years of relevant experience.\nCTC: 25-27 LPA. Interview process mein 3 rounds honge.\nPerks:\n- Health insurance for family.\n- Notice period: 30 days or less preferred.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "company": {
+          "gold": null,
+          "pred": "Indore"
+        }
+      }
+    },
+    {
+      "id": "jp-00361",
+      "input": "Account Executive chahiye!\nOur client, a leading consumer brand, is hiring. We ship fast and learn from customers every week. We believe in ownership and clear writing.\nOffice Navi Mumbai mein hai. You will work from our office.\nResponsibilities:\n- Report weekly progress to the leadership team.\n- Team ke saath milke targets achieve karna.\n- Prepare clear documentation and reports.\nRequirements:\n- Must know: CRM, B2B sales, Salesforce.\n- B.Tech/MCA preferred but not mandatory.\n- Should be able to work with deadlines.\n- Good communication in English and Hindi.\n- Kam se kam 1 saal ka experience chahiye.\n₹4.5-14.5 LPA + variable.\nPerks:\n- ESOPs for early team members.\n- Notice period: 30 days or less preferred.\n- Joining bonus available.\n- Free lunch and snacks.\nShare your resume with us.",
+      "wrong_fields": {
+        "company": {
+          "gold": null,
+          "pred": "Our client"
+        }
+      }
+    },
+    {
+      "id": "jp-00668",
+      "input": "Job opening - Motion Designer We are a well-funded Series B startup in the fintech space.  Job location - Kolkata. Hafte mein 2 din office, baaki ghar se. What you'll do: Own end-to-end delivery of key projects. Team ke saath milke targets achieve karna. Prepare clear documentation and reports. Mentor junior team members. Improve processes and track metrics. Talk to customers and understand their pain points. Aapko aana chahiye: wireframes, prototyping, Illustrator, Adobe XD. Strong problem-solving skills. Graduate in any stream. Exp: 8-12 yrs. CTC: 21-25 LPA. You will work with a team of 12 people. Laptop provided. Interested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "design",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "hybrid",
+          "pred": null
+        },
+        "location": {
+          "gold": "Kolkata",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 8,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 25,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-01676",
+      "input": "Hiring: Customer Support Lead. We are a bootstrapped team of 300 people solving real problems.  Job location - Nagpur. Full time, office se kaam (WFO). What you'll do: Work closely with cross-functional teams. Improve processes and track metrics. Talk to customers and understand their pain points. Prepare clear documentation and reports. Handle 2-3 projects at the same time. Skills: vendor management, SOPs, process improvement, inventory. B.Tech/MCA preferred but not mandatory. Graduate in any stream. Achhi communication skills honi chahiye. Minimum 4 years of experience required. Pay: 9L - 12L per annum. Health insurance for family. Laptop provided. Apply now!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00638",
+      "input": "Job opening - SEO Specialist | Kalpa Digital LLP\nAt Kalpa Digital LLP, we are building the future of logistics for Bharat. We raised our last round from top investors.\nOffice Pune mein hai. Hybrid: 3 days office, 2 days WFH.\nResponsibilities:\n- Team ke saath milke targets achieve karna.\n- Talk to customers and understand their pain points.\n- Prepare clear documentation and reports.\n- Mentor junior team members.\n- Own end-to-end delivery of key projects.\nRequirements:\n- Aapko aana chahiye: content strategy, Google Ads, email marketing, analytics, branding.\n- Graduate in any stream.\n- You have 12-17 years of relevant experience.\nPay: 27L - 29L per annum.\nPerks:\n- Flexible leave policy.\n- Notice period: 30 days or less preferred.\nInterested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-01027",
+      "input": "We're hiring a HR Generalist. Our client, a leading consumer brand, is hiring.  Office Mysuru mein hai. This is a work-from-office role, 5 days a week. What you'll do: Handle 2-3 projects at the same time. Mentor junior team members. Prepare clear documentation and reports. Tech/skills: Tally, GST, recruitment, financial modelling, compliance. Should be able to work with deadlines. Good communication in English and Hindi. You have 12-17 years of relevant experience. CTC upto ₹26 LPA (fixed + bonus). This role reports to our co-founder. Interview: 2 rounds. ESOPs for early team members. Immediate joiners preferred.",
+      "wrong_fields": {
+        "company": {
+          "gold": null,
+          "pred": "leading consumer brand"
+        }
+      }
+    },
+    {
+      "id": "jp-00098",
+      "input": "We are looking for a Payroll Executive. We are a bootstrapped team of 12 people solving real problems. Our products are used in more than 200 cities. HQ is in Chennai; this role sits in our Gurugram office. Hafte mein 2 din office, baaki ghar se. What you'll do: Own end-to-end delivery of key projects. Prepare clear documentation and reports. Mentor junior team members. Improve processes and track metrics. Skills: Tally, payroll, GST. B.Tech/MCA preferred but not mandatory. Exp: 8-12 yrs. 26 LPA tak ka package mil sakta hai. Hiring process: screening call, assignment, final interview. Interview: 2 rounds. Free lunch and snacks. Annual learning budget of Rs 50,000. Health insurance for family. DM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "hybrid",
+          "pred": null
+        },
+        "location": {
+          "gold": "Gurugram",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 8,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 26,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-01352",
+      "input": "Brand Manager chahiye Greenleaf Logistics Pvt. Ltd. mein! Greenleaf Logistics Pvt. Ltd. is a profitable company with clients in India and the Middle East. We ship fast and learn from customers every week. We raised our last round from top investors. Job location - Bengaluru. Onsite role. What you'll do: Handle 2-3 projects at the same time. Mentor junior team members. Own end-to-end delivery of key projects. Drive quality and timely execution. Aapko aana chahiye: SEO, branding. B.Tech/MCA preferred but not mandatory. Kam se kam 4 saal ka experience chahiye. CTC: 10-14 LPA. Health insurance for family. Laptop provided. Apply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "product"
+        }
+      }
+    },
+    {
+      "id": "jp-00072",
+      "input": "Jugnu Digital LLP is looking for a Logistics Coordinator. Founded in 2010, Jugnu Digital LLP has a team of 300+ people. Culture is open, feedback-driven and fun. Location: Gurugram. Daily office aana hoga. What you'll do: Team ke saath milke targets achieve karna. Own end-to-end delivery of key projects. Improve processes and track metrics. Work closely with cross-functional teams. Handle 2-3 projects at the same time. Skills: SLAs, SOPs. Graduate in any stream. Achhi communication skills honi chahiye. Bachelor's degree in a relevant field. Exp: 4-9 yrs. Compensation: as per industry standards. You will join a pod of 6 engineers, designers and PMs. Hiring process: screening call, assignment, final interview. Joining bonus available. Interview: 2 rounds. ESOPs for early team members. Annual learning budget of Rs 50,000. Apply now!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-01645",
+      "input": "Hiring: Supply Chain Executive at Monsoon Technologies LLP.\nMonsoon Technologies LLP is hiring! Hamari team tezi se grow kar rahi hai. We ship fast and learn from customers every week.\nJob location - New Delhi. Hafte mein 2 din office, baaki ghar se.\nResponsibilities:\n- Handle 2-3 projects at the same time.\n- Work closely with cross-functional teams.\n- Team ke saath milke targets achieve karna.\nRequirements:\n- Aapko aana chahiye: inventory, SOPs, process improvement, last-mile delivery, vendor management.\n- B.Tech/MCA preferred but not mandatory.\n- Achhi communication skills honi chahiye.\n- 10 to 13 yrs exp in a similar role.\nSalary: ₹20,00,000 - ₹23,00,000 per annum.\nPerks:\n- Notice period: 30 days or less preferred.\n- Joining bonus available.\n- Annual learning budget of Rs 50,000.\n- Free lunch and snacks.\nInterested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        },
+        "salary_lpa_max": {
+          "gold": 23,
+          "pred": 2300000
+        }
+      }
+    },
+    {
+      "id": "jp-01216",
+      "input": "Hiring: Group Product Manager at Kestrel Mobility LLP.\nAt Kestrel Mobility LLP, we are building the future of logistics for Bharat. We believe in ownership and clear writing. Our products are used in more than 200 cities.\nRemote-first team, work from anywhere in India.\nResponsibilities:\n- Mentor junior team members.\n- Improve processes and track metrics.\n- Handle 2-3 projects at the same time.\nRequirements:\n- Skills: Jira, stakeholder management.\n- Strong problem-solving skills.\n- Comfortable with ambiguity and fast change.\n- Freshers welcome.\nSalary discuss karenge interview ke baad. Interview process mein 3 rounds honge.\nPerks:\n- Flexible leave policy.\n- Annual learning budget of Rs 50,000.\n- Free lunch and snacks.\nInterested? Send your CV.",
+      "wrong_fields": {
+        "min_experience_years": {
+          "gold": 0,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00371",
+      "input": "Hiring: GenAI Engineer at Indigo Byte Retail Private Limited. At Indigo Byte Retail Private Limited, we are building the future of logistics for Bharat. The team works in English and Hindi. Hamari team chhoti hai par impact bada hai. HQ is in Vadodara; this role sits in our New Delhi office. Onsite role. What you'll do: Handle 2-3 projects at the same time. Own end-to-end delivery of key projects. Report weekly progress to the leadership team. Must know: SQL, LLMs, PyTorch, Python, scikit-learn. Should be able to work with deadlines. Minimum 5 years of experience required. CTC: 25 LPA. You will work with a team of 12 people. ESOPs for early team members. Laptop provided. Flexible leave policy. DM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-01050",
+      "input": "HR Business Partner chahiye Kalpa Edtech Private Limited mein! Kalpa Edtech Private Limited works with D2C brands to scale their online business. Culture is open, feedback-driven and fun. We believe in ownership and clear writing. Location: Delhi. Full time, office se kaam (WFO). What you'll do: Prepare clear documentation and reports. Drive quality and timely execution. Talk to customers and understand their pain points. Team ke saath milke targets achieve karna. Must know: compliance, Tally, payroll. Comfortable with ambiguity and fast change. Strong problem-solving skills. Minimum 2 years of experience required. CTC upto ₹10.5 LPA (fixed + bonus). You will work with a team of 8 people. Interview process mein 3 rounds honge. Laptop provided. Notice period: 30 days or less preferred. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": "product"
+        }
+      }
+    },
+    {
+      "id": "jp-01111",
+      "input": "We're hiring a Digital Marketing Manager. A reputed MNC is looking for a strong candidate. We raised our last round from top investors. HQ is in Mysuru; this role sits in our Chennai office. Full time, office se kaam (WFO). What you'll do: Prepare clear documentation and reports. Work closely with cross-functional teams. Handle 2-3 projects at the same time. Drive quality and timely execution. Own end-to-end delivery of key projects. Skills: SEO, Google Ads, analytics. Good communication in English and Hindi. Strong problem-solving skills. Bachelor's degree in a relevant field. 5+ yrs experience zaroori hai. Package up to 23 LPA. You will report to the Head of Marketing. Flexible leave policy. Laptop provided. Joining bonus available. Apply now!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": null
+        },
+        "location": {
+          "gold": "Chennai",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 5,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 23,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00889",
+      "input": "Deccan Arc Software Inc is looking for a Performance Marketer. Deccan Arc Software Inc works with D2C brands to scale their online business. Our customers include banks, retailers and D2C brands. We believe in ownership and clear writing. Office Mumbai mein hai. Full time, office se kaam (WFO). What you'll do: Talk to customers and understand their pain points. Handle 2-3 projects at the same time. Own end-to-end delivery of key projects. Aapko aana chahiye: email marketing, analytics, Google Ads, SEO. Should be able to work with deadlines. Minimum 2 years of experience required. Pay: 8L - 10L per annum. You will work with a team of 6 people. Hiring process: screening call, assignment, final interview. Free lunch and snacks. Annual learning budget of Rs 50,000. Interested? Send your CV.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-00544",
+      "input": "Hiring: Senior Product Manager at Lotus Grid Edtech Pvt Ltd.\nLotus Grid Edtech Pvt Ltd helps lakhs of customers manage their money better. We raised our last round from top investors.\nLocation: Kochi. Onsite role.\nResponsibilities:\n- Own end-to-end delivery of key projects.\n- Talk to customers and understand their pain points.\n- Mentor junior team members.\n- Report weekly progress to the leadership team.\n- Team ke saath milke targets achieve karna.\nRequirements:\n- Must know: user research, stakeholder management, SQL.\n- Bachelor's degree in a relevant field.\n- You have 6-10 years of relevant experience.\n20 LPA tak ka package mil sakta hai. You will report to the Head of Product.\nPerks:\n- Laptop provided.\n- Health insurance for family.\n- Annual learning budget of Rs 50,000.\n- Free lunch and snacks.\nApply now!",
+      "wrong_fields": {
+        "company": {
+          "gold": "Lotus Grid Edtech Pvt Ltd",
+          "pred": "Lotus Grid Edtech Pvt Ltd."
+        }
+      }
+    },
+    {
+      "id": "jp-01682",
+      "input": "Job opening - Social Media Manager\nWe are a well-funded Series B startup in the fintech space. \nJob location - Kochi. Work mode: On-site.\nResponsibilities:\n- Talk to customers and understand their pain points.\n- Handle 2-3 projects at the same time.\n- Team ke saath milke targets achieve karna.\n- Work closely with cross-functional teams.\n- Drive quality and timely execution.\n- Own end-to-end delivery of key projects.\nRequirements:\n- Skills: branding, SEO.\n- Bachelor's degree in a relevant field.\n- Achhi communication skills honi chahiye.\n- Freshers welcome.\nPackage up to 9 LPA. You will report to the Head of Marketing. Hiring process: screening call, assignment, final interview.\nPerks:\n- Flexible leave policy.\n- ESOPs for early team members.\n- Free lunch and snacks.\n- Health insurance for family.\nImmediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": null
+        },
+        "location": {
+          "gold": "Kochi",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 0,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 9,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00606",
+      "input": "We're hiring a Operations Manager to join Quantra Analytics Inc. At Quantra Analytics Inc, we are building the future of logistics for Bharat. Hamari team chhoti hai par impact bada hai. Remote job hai, ghar se kaam kar sakte ho. What you'll do: Drive quality and timely execution. Improve processes and track metrics. Prepare clear documentation and reports. Own end-to-end delivery of key projects. Skills: SLAs, Excel. Strong problem-solving skills. Comfortable with ambiguity and fast change. Minimum 10 years of experience required. Salary: ₹15,00,000 - ₹18,00,000 per annum. Selection: 2 technical rounds + HR round. Notice period: 30 days or less preferred. Flexible leave policy. Immediate joiners preferred.",
+      "wrong_fields": {
+        "salary_lpa_max": {
+          "gold": 18,
+          "pred": 1800000
+        }
+      }
+    },
+    {
+      "id": "jp-01188",
+      "input": "Hiring: Payroll Executive at Deccan Arc Digital LLP. Deccan Arc Digital LLP works with D2C brands to scale their online business. We raised our last round from top investors. We ship fast and learn from customers every week. HQ is in Gurugram; this role sits in our Bangalore office. Hybrid working, office twice a week. What you'll do: Prepare clear documentation and reports. Drive quality and timely execution. Mentor junior team members. Team ke saath milke targets achieve karna. Work closely with cross-functional teams. Aapko aana chahiye: financial modelling, Tally, recruitment, GST, HRMS. Should be able to work with deadlines. B.Tech/MCA preferred but not mandatory. Achhi communication skills honi chahiye. At least 1 years of hands-on experience. Package up to 7 LPA. Interview process mein 3 rounds honge. Annual learning budget of Rs 50,000. ESOPs for early team members. Notice period: 30 days or less preferred. Free lunch and snacks. DM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "hybrid",
+          "pred": null
+        },
+        "company": {
+          "gold": "Deccan Arc Digital LLP",
+          "pred": null
+        },
+        "location": {
+          "gold": "Bangalore",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 1,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 7,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-01877",
+      "input": "Job opening - Brand Manager | Riverstone Solutions LLP\nRiverstone Solutions LLP works with D2C brands to scale their online business. \nWFH permanently.\nResponsibilities:\n- Handle 2-3 projects at the same time.\n- Drive quality and timely execution.\n- Mentor junior team members.\n- Improve processes and track metrics.\n- Team ke saath milke targets achieve karna.\nRequirements:\n- Tech/skills: Google Ads, branding, analytics.\n- Graduate in any stream.\nSalary range 4 - 6 LPA.\nPerks:\n- Notice period: 30 days or less preferred.\n- Health insurance for family.\n- Laptop provided.\n- ESOPs for early team members.\nShare your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "product"
+        },
+        "work_mode": {
+          "gold": "remote",
+          "pred": "hybrid"
+        }
+      }
+    },
+    {
+      "id": "jp-01584",
+      "input": "Job opening - Social Media Manager | Quantra Foods Pvt. Ltd.\nAt Quantra Foods Pvt. Ltd., we are building the future of logistics for Bharat. The team works in English and Hindi. Culture is open, feedback-driven and fun.\nBased out of our Chennai office. This is a work-from-office role, 5 days a week.\nResponsibilities:\n- Mentor junior team members.\n- Report weekly progress to the leadership team.\n- Improve processes and track metrics.\n- Prepare clear documentation and reports.\n- Drive quality and timely execution.\n- Team ke saath milke targets achieve karna.\nRequirements:\n- Skills: Google Ads, branding, analytics.\n- Should be able to work with deadlines.\n- B.Tech/MCA preferred but not mandatory.\n- Graduate in any stream.\n- Minimum 4 years of experience required.\nYou will work with a team of 8 people.\nPerks:\n- Annual learning budget of Rs 50,000.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-01086",
+      "input": "Job opening - UX Researcher | Monsoon Digital LLP At Monsoon Digital LLP, we are building the future of logistics for Bharat. Our customers include banks, retailers and D2C brands. We ship fast and learn from customers every week. Location: Navi Mumbai. Work mode: On-site. What you'll do: Team ke saath milke targets achieve karna. Handle 2-3 projects at the same time. Mentor junior team members. Improve processes and track metrics. Report weekly progress to the leadership team. Prepare clear documentation and reports. Tech/skills: Illustrator, wireframes, Adobe XD, prototyping, Figma. Comfortable with ambiguity and fast change. Strong problem-solving skills. Should be able to work with deadlines. Kam se kam 1 saal ka experience chahiye. Pay: 7L - 10L per annum. You will report to the Head of Design. Selection: 2 technical rounds + HR round. ESOPs for early team members. Joining bonus available. Health insurance for family. Interview: 2 rounds. Apply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "design",
+          "pred": "product"
+        }
+      }
+    },
+    {
+      "id": "jp-01597",
+      "input": "Job opening - Talent Acquisition Specialist We are a bootstrapped team of 12 people solving real problems.  Fully remote role. What you'll do: Mentor junior team members. Talk to customers and understand their pain points. Team ke saath milke targets achieve karna. Prepare clear documentation and reports. Own end-to-end delivery of key projects. Aapko aana chahiye: recruitment, payroll. Should be able to work with deadlines. Freshers welcome. Package up to 9 LPA. Interview process mein 3 rounds honge. Health insurance for family. Apply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": "sales"
+        },
+        "min_experience_years": {
+          "gold": 0,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-01833",
+      "input": "We are looking for a Key Account Manager.\nA reputed MNC is looking for a strong candidate. We raised our last round from top investors. We ship fast and learn from customers every week.\nJob location - Pune. Full time, office se kaam (WFO).\nResponsibilities:\n- Report weekly progress to the leadership team.\n- Talk to customers and understand their pain points.\n- Handle 2-3 projects at the same time.\n- Drive quality and timely execution.\nRequirements:\n- Tech/skills: Salesforce, cold calling.\n- Local language knowledge is a plus.\n- Comfortable with ambiguity and fast change.\n- Bachelor's degree in a relevant field.\n- At least 7 years of hands-on experience.\nCTC no bar for the right candidate. Selection: 2 technical rounds + HR round.\nPerks:\n- Health insurance for family.\n- Free lunch and snacks.\n- Flexible leave policy.\n- Joining bonus available.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "company": {
+          "gold": null,
+          "pred": "reputed MNC"
+        }
+      }
+    },
+    {
+      "id": "jp-00662",
+      "input": "Tarang Technologies Pvt. Ltd. is looking for a GenAI Engineer.\nTarang Technologies Pvt. Ltd. helps lakhs of customers manage their money better. Hamari team chhoti hai par impact bada hai. Culture is open, feedback-driven and fun.\nBased out of our Delhi office. Daily office aana hoga.\nResponsibilities:\n- Talk to customers and understand their pain points.\n- Report weekly progress to the leadership team.\n- Own end-to-end delivery of key projects.\n- Prepare clear documentation and reports.\n- Drive quality and timely execution.\nRequirements:\n- Aapko aana chahiye: Tableau, Power BI, LLMs, PyTorch.\n- Achhi communication skills honi chahiye.\n- B.Tech/MCA preferred but not mandatory.\n- Kam se kam 10 saal ka experience chahiye.\nCTC upto ₹28 LPA (fixed + bonus). Selection: 2 technical rounds + HR round.\nPerks:\n- Health insurance for family.\n- Annual learning budget of Rs 50,000.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-01814",
+      "input": "Job opening - Warehouse Supervisor | Udaan Grid Logistics Pvt. Ltd.\nFounded in 2012, Udaan Grid Logistics Pvt. Ltd. has a team of 40+ people. \nHQ is in Chennai; this role sits in our Nagpur office. Daily office aana hoga.\nResponsibilities:\n- Report weekly progress to the leadership team.\n- Work closely with cross-functional teams.\n- Improve processes and track metrics.\n- Mentor junior team members.\n- Own end-to-end delivery of key projects.\nRequirements:\n- Skills: last-mile delivery, vendor management.\n- Attention to detail is a must.\n- Achhi communication skills honi chahiye.\n- Should be able to work with deadlines.\n4 se 7 lakh per annum. This role reports to our co-founder. Interview process mein 3 rounds honge.\nPerks:\n- ESOPs for early team members.\n- Laptop provided.\n- Notice period: 30 days or less preferred.\nDM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "software_engineering"
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": "remote"
+        },
+        "salary_lpa_max": {
+          "gold": 7,
+          "pred": 4
+        }
+      }
+    },
+    {
+      "id": "jp-00689",
+      "input": "We're hiring a Data Engineer to join Everfern Analytics LLP. Everfern Analytics LLP is hiring! Hamari team tezi se grow kar rahi hai.  Office Bangalore mein hai. Daily office aana hoga. What you'll do: Improve processes and track metrics. Talk to customers and understand their pain points. Report weekly progress to the leadership team. Work closely with cross-functional teams. Own end-to-end delivery of key projects. Drive quality and timely execution. Must know: Tableau, Python. Strong problem-solving skills. At least 6 years of hands-on experience. Salary discuss karenge interview ke baad. Walk-in interviews on Saturday, 10 AM to 1 PM. Flexible leave policy. Joining bonus available. DM for referral.",
+      "wrong_fields": {
+        "work_mode": {
+          "gold": "onsite",
+          "pred": "hybrid"
+        }
+      }
+    },
+    {
+      "id": "jp-00811",
+      "input": "Job opening - Brand Manager | Pixelpine Analytics LLP Pixelpine Analytics LLP is hiring! Hamari team tezi se grow kar rahi hai. Our products are used in more than 200 cities. Based out of our Chandigarh office. Hybrid: 3 days office, 2 days WFH. What you'll do: Drive quality and timely execution. Prepare clear documentation and reports. Handle 2-3 projects at the same time. Talk to customers and understand their pain points. Tech/skills: Google Ads, email marketing, analytics, Meta Ads, branding. Comfortable with ambiguity and fast change. Achhi communication skills honi chahiye. Good communication in English and Hindi. Kam se kam 3 saal ka experience chahiye. 10 se 13 lakh per annum. Selection: 2 technical rounds + HR round. Notice period: 30 days or less preferred. Interview: 2 rounds. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "hybrid",
+          "pred": null
+        },
+        "company": {
+          "gold": "Pixelpine Analytics LLP",
+          "pred": null
+        },
+        "location": {
+          "gold": "Chandigarh",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 3,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 13,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-01350",
+      "input": "Hiring: Brand Manager at Riverstone Labs Inc.\nRiverstone Labs Inc is a profitable company with clients in India and the Middle East. We believe in ownership and clear writing. Our products are used in more than 200 cities.\nFlexible hybrid setup.\nResponsibilities:\n- Work closely with cross-functional teams.\n- Team ke saath milke targets achieve karna.\n- Improve processes and track metrics.\nRequirements:\n- Aapko aana chahiye: Google Ads, Meta Ads, branding, email marketing.\n- B.Tech/MCA preferred but not mandatory.\n- Strong problem-solving skills.\nCTC: 4-12 LPA. You will join a pod of 8 engineers, designers and PMs. Selection: 2 technical rounds + HR round.\nPerks:\n- Annual learning budget of Rs 50,000.\n- Joining bonus available.\n- Flexible leave policy.\n- Notice period: 30 days or less preferred.\nApply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "product"
+        }
+      }
+    },
+    {
+      "id": "jp-01427",
+      "input": "Job opening - Android Developer We are a well-funded Series B startup in the fintech space. We ship fast and learn from customers every week. Based out of our Coimbatore office. Daily office aana hoga. What you'll do: Own end-to-end delivery of key projects. Talk to customers and understand their pain points. Improve processes and track metrics. Report weekly progress to the leadership team. Must know: Kotlin, microservices, Spring Boot, Node.js. B.Tech/MCA preferred but not mandatory. 8 to 13 yrs exp in a similar role. 19 se 24 lakh per annum. Interview process mein 3 rounds honge. Annual learning budget of Rs 50,000. ESOPs for early team members. Flexible leave policy. Share your resume with us.",
+      "wrong_fields": {
+        "salary_lpa_max": {
+          "gold": 24,
+          "pred": 19
+        }
+      }
+    },
+    {
+      "id": "jp-00814",
+      "input": "We are looking for a Computer Vision Engineer.\nWe are a well-funded Series B startup in the fintech space. The team works in English and Hindi.\nJob location - Jaipur. Full time, office se kaam (WFO).\nResponsibilities:\n- Mentor junior team members.\n- Work closely with cross-functional teams.\n- Own end-to-end delivery of key projects.\n- Talk to customers and understand their pain points.\n- Improve processes and track metrics.\nRequirements:\n- Aapko aana chahiye: PyTorch, Spark.\n- Strong problem-solving skills.\n- Should be able to work with deadlines.\n- Minimum 3 years of experience required.\n₹14-17 LPA + variable.\nPerks:\n- Health insurance for family.\n- Flexible leave policy.\nShare your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-01419",
+      "input": "Riverstone Solutions is looking for a Inside Sales Executive. Riverstone Solutions helps lakhs of customers manage their money better. Our customers include banks, retailers and D2C brands. Our products are used in more than 200 cities. Based out of our Nagpur office. Hybrid working, office twice a week. What you'll do: Prepare clear documentation and reports. Drive quality and timely execution. Improve processes and track metrics. Team ke saath milke targets achieve karna. Handle 2-3 projects at the same time. Own end-to-end delivery of key projects. Tech/skills: cold calling, lead generation, Salesforce, negotiation. Graduate in any stream. Minimum 3 years of experience required. Salary: ₹8,00,000 - ₹12,00,000 per annum. Walk-in interviews on Saturday, 10 AM to 1 PM. Free lunch and snacks. Annual learning budget of Rs 50,000. Apply now!",
+      "wrong_fields": {
+        "salary_lpa_max": {
+          "gold": 12,
+          "pred": 120
+        }
+      }
+    },
+    {
+      "id": "jp-01266",
+      "input": "Job opening - ML Engineer | Halcyon Logistics Inc Halcyon Logistics Inc is hiring! Hamari team tezi se grow kar rahi hai. We raised our last round from top investors. Hamari team chhoti hai par impact bada hai. HQ is in Delhi; this role sits in our Kolkata office. Work mode: Hybrid. What you'll do: Team ke saath milke targets achieve karna. Report weekly progress to the leadership team. Handle 2-3 projects at the same time. Tech/skills: Python, statistics. Bachelor's degree in a relevant field. Strong problem-solving skills. 5 to 7 yrs exp in a similar role. CTC upto ₹16 LPA (fixed + bonus). You will join a pod of 8 engineers, designers and PMs. Flexible leave policy. ESOPs for early team members. Free lunch and snacks. Joining bonus available. Apply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "hybrid",
+          "pred": null
+        },
+        "company": {
+          "gold": "Halcyon Logistics Inc",
+          "pred": null
+        },
+        "location": {
+          "gold": "Kolkata",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 5,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 16,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00673",
+      "input": "Hiring: SEO Specialist at Vayu Labs.\nVayu Labs is a profitable company with clients in India and the Middle East. \nWork mode: Remote.\nResponsibilities:\n- Team ke saath milke targets achieve karna.\n- Work closely with cross-functional teams.\n- Talk to customers and understand their pain points.\n- Prepare clear documentation and reports.\n- Own end-to-end delivery of key projects.\n- Mentor junior team members.\nRequirements:\n- Skills: email marketing, SEO, branding, content strategy, Google Ads.\n- Strong problem-solving skills.\n- Achhi communication skills honi chahiye.\nPay: 5L - 9L per annum.\nPerks:\n- Joining bonus available.\n- Interview: 2 rounds.\n- Free lunch and snacks.\nApply now!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-01693",
+      "input": "We're hiring a Supply Chain Executive to join Deccan Arc Systems. At Deccan Arc Systems, we are building the future of logistics for Bharat.  Based out of our Coimbatore office. Work mode: Hybrid. What you'll do: Drive quality and timely execution. Talk to customers and understand their pain points. Mentor junior team members. Must know: vendor management, process improvement, last-mile delivery. Attention to detail is a must. Experience: 4+ years. 14 LPA tak ka package mil sakta hai. Notice period: 30 days or less preferred. Annual learning budget of Rs 50,000. Joining bonus available. Flexible leave policy. Share your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00727",
+      "input": "We're hiring a NLP Engineer to join Kestrel Technologies. At Kestrel Technologies, we are building the future of logistics for Bharat.  Remote-first team, work from anywhere in India. What you'll do: Mentor junior team members. Prepare clear documentation and reports. Own end-to-end delivery of key projects. Drive quality and timely execution. Handle 2-3 projects at the same time. Improve processes and track metrics. Skills: LLMs, scikit-learn, Power BI, statistics, SQL. Bachelor's degree in a relevant field. B.Tech/MCA preferred but not mandatory. Graduate in any stream. Kam se kam 10 saal ka experience chahiye. CTC upto ₹32 LPA (fixed + bonus). You will work with a team of 4 people. Walk-in interviews on Saturday, 10 AM to 1 PM. Interview: 2 rounds. Annual learning budget of Rs 50,000. Share your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "remote",
+          "pred": null
+        },
+        "company": {
+          "gold": "Kestrel Technologies",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 10,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 32,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00897",
+      "input": "Job opening - HR Business Partner | Lotus Grid Retail Inc Lotus Grid Retail Inc is a profitable company with clients in India and the Middle East. Hamari team chhoti hai par impact bada hai. Hafte mein 2 din office, baaki ghar se. What you'll do: Handle 2-3 projects at the same time. Mentor junior team members. Talk to customers and understand their pain points. Improve processes and track metrics. Tech/skills: GST, recruitment, financial modelling, compliance. Comfortable with ambiguity and fast change. Kam se kam 6 saal ka experience chahiye. CTC: 12-14 LPA. You will report to the Head of Finance Hr. Interview process mein 3 rounds honge. ESOPs for early team members. Interview: 2 rounds. Apply now!",
+      "wrong_fields": {
+        "location": {
+          "gold": null,
+          "pred": "India"
+        }
+      }
+    },
+    {
+      "id": "jp-01282",
+      "input": "We're hiring a Data Engineer to join Nimbus Mobility Pvt. Ltd.. Founded in 2011, Nimbus Mobility Pvt. Ltd. has a team of 300+ people.  HQ is in Jaipur; this role sits in our Gurgaon office. Daily office aana hoga. What you'll do: Mentor junior team members. Work closely with cross-functional teams. Improve processes and track metrics. Aapko aana chahiye: scikit-learn, Spark, Python, Power BI. Graduate in any stream. 12 to 17 yrs exp in a similar role. 37 LPA tak ka package mil sakta hai. You will work with a team of 12 people. Notice period: 30 days or less preferred. Annual learning budget of Rs 50,000. Health insurance for family. DM for referral.",
+      "wrong_fields": {
+        "work_mode": {
+          "gold": "onsite",
+          "pred": "hybrid"
+        }
+      }
+    },
+    {
+      "id": "jp-00586",
+      "input": "Hiring: HR Generalist at Udaan Grid Ventures Pvt Ltd. Udaan Grid Ventures Pvt Ltd works with D2C brands to scale their online business. Culture is open, feedback-driven and fun. Our customers include banks, retailers and D2C brands. Office New Delhi mein hai. This is a work-from-office role, 5 days a week. What you'll do: Prepare clear documentation and reports. Handle 2-3 projects at the same time. Mentor junior team members. Tech/skills: HRMS, payroll, Tally, GST. Strong problem-solving skills. B.Tech/MCA preferred but not mandatory. Exp: 7-11 yrs. Salary: Rs 19 LPA to Rs 23 LPA. You will join a pod of 12 engineers, designers and PMs. Free lunch and snacks. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00657",
+      "input": "Field Sales Officer chahiye! Our client, a leading consumer brand, is hiring. We believe in ownership and clear writing. Office Nagpur mein hai. You will work from our office. What you'll do: Work closely with cross-functional teams. Report weekly progress to the leadership team. Talk to customers and understand their pain points. Skills: Salesforce, CRM, SaaS sales, cold calling. Local language knowledge is a plus. At least 4 years of hands-on experience. Salary discuss karenge interview ke baad. You will work with a team of 8 people. Health insurance for family. ESOPs for early team members. Immediate joiners preferred.",
+      "wrong_fields": {
+        "company": {
+          "gold": null,
+          "pred": "Our client"
+        }
+      }
+    },
+    {
+      "id": "jp-00374",
+      "input": "We're hiring a Digital Marketing Manager to join Everfern Systems Pvt Ltd.\nEverfern Systems Pvt Ltd helps lakhs of customers manage their money better. Our customers include banks, retailers and D2C brands. The team works in English and Hindi.\nLocation: Thiruvananthapuram. Hafte mein 2 din office, baaki ghar se.\nResponsibilities:\n- Team ke saath milke targets achieve karna.\n- Improve processes and track metrics.\n- Mentor junior team members.\n- Own end-to-end delivery of key projects.\nRequirements:\n- Aapko aana chahiye: SEO, analytics, content strategy.\n- Strong problem-solving skills.\n- You have 1-6 years of relevant experience.\nYou will work with a team of 6 people. Selection: 2 technical rounds + HR round.\nPerks:\n- ESOPs for early team members.\nDM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-01291",
+      "input": "We're hiring a Payroll Executive to join Vayu Foods. Vayu Foods is hiring! Hamari team tezi se grow kar rahi hai.  Office Kolkata mein hai. Full time, office se kaam (WFO). What you'll do: Work closely with cross-functional teams. Report weekly progress to the leadership team. Drive quality and timely execution. Team ke saath milke targets achieve karna. Handle 2-3 projects at the same time. Must know: financial modelling, Tally, payroll, Excel. Graduate in any stream. Bachelor's degree in a relevant field. 5+ yrs experience zaroori hai. Package up to 19 LPA. You will work with a team of 12 people. Selection: 2 technical rounds + HR round. Notice period: 30 days or less preferred. ESOPs for early team members. Immediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": null
+        },
+        "company": {
+          "gold": "Vayu Foods",
+          "pred": null
+        },
+        "location": {
+          "gold": "Kolkata",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 5,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 19,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00326",
+      "input": "We're hiring a Sales Manager to join Bluepeak Ventures Pvt Ltd.\nBluepeak Ventures Pvt Ltd is hiring! Hamari team tezi se grow kar rahi hai. The team works in English and Hindi.\nHQ is in Nagpur; this role sits in our Navi Mumbai office. Full time, office se kaam (WFO).\nResponsibilities:\n- Improve processes and track metrics.\n- Prepare clear documentation and reports.\n- Handle 2-3 projects at the same time.\n- Work closely with cross-functional teams.\n- Drive quality and timely execution.\n- Mentor junior team members.\nRequirements:\n- Skills: SaaS sales, B2B sales, CRM.\n- Attention to detail is a must.\n- Comfortable with ambiguity and fast change.\n- B.Tech/MCA preferred but not mandatory.\n- Exp: 1-6 yrs.\nPay: 5L - 11L per annum. You will report to the Head of Sales. Selection: 2 technical rounds + HR round.\nPerks:\n- Notice period: 30 days or less preferred.\n- Health insurance for family.\n- ESOPs for early team members.\nImmediate joiners preferred.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "sales",
+          "pred": null
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": null
+        },
+        "company": {
+          "gold": "Bluepeak Ventures Pvt Ltd",
+          "pred": null
+        },
+        "location": {
+          "gold": "Navi Mumbai",
+          "pred": null
+        },
+        "min_experience_years": {
+          "gold": 1,
+          "pred": null
+        },
+        "salary_lpa_max": {
+          "gold": 11,
+          "pred": null
+        }
+      }
+    },
+    {
+      "id": "jp-00033",
+      "input": "Deccan Arc Fintech is looking for a Logistics Coordinator. Founded in 2010, Deccan Arc Fintech has a team of 40+ people. Culture is open, feedback-driven and fun. Location: Lucknow. Work mode: Hybrid. What you'll do: Talk to customers and understand their pain points. Own end-to-end delivery of key projects. Handle 2-3 projects at the same time. Prepare clear documentation and reports. Mentor junior team members. Improve processes and track metrics. Must know: inventory, Excel, vendor management, SLAs. Attention to detail is a must. At least 7 years of hands-on experience. Package up to 23 LPA. Selection: 2 technical rounds + HR round. Health insurance for family. Annual learning budget of Rs 50,000. Share your resume with us.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "operations",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-00151",
+      "input": "Content Marketing Lead chahiye Kalpa Software Pvt Ltd mein! Kalpa Software Pvt Ltd is hiring! Hamari team tezi se grow kar rahi hai. Culture is open, feedback-driven and fun. Our products are used in more than 200 cities. HQ is in Nagpur; this role sits in our Delhi office. Onsite role. What you'll do: Mentor junior team members. Team ke saath milke targets achieve karna. Improve processes and track metrics. Talk to customers and understand their pain points. Prepare clear documentation and reports. Handle 2-3 projects at the same time. Aapko aana chahiye: analytics, email marketing, SEO, Google Ads, content strategy. Strong problem-solving skills. 2 to 5 yrs exp in a similar role. Pay: 7L - 11L per annum. Interview process mein 3 rounds honge. Notice period: 30 days or less preferred. Flexible leave policy. Laptop provided. Joining bonus available. Apply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "marketing",
+          "pred": "data_ai"
+        }
+      }
+    },
+    {
+      "id": "jp-01128",
+      "input": "GenAI Engineer chahiye Trikon Mobility LLP mein! Trikon Mobility LLP helps lakhs of customers manage their money better. The team works in English and Hindi. We raised our last round from top investors. Remote job hai, ghar se kaam kar sakte ho. What you'll do: Improve processes and track metrics. Mentor junior team members. Prepare clear documentation and reports. Handle 2-3 projects at the same time. Own end-to-end delivery of key projects. Team ke saath milke targets achieve karna. Must know: PyTorch, Python. Bachelor's degree in a relevant field. Local language knowledge is a plus. Should be able to work with deadlines. Minimum 5 years of experience required. CTC upto ₹17 LPA (fixed + bonus). You will join a pod of 6 engineers, designers and PMs. Walk-in interviews on Saturday, 10 AM to 1 PM. Notice period: 30 days or less preferred. Flexible leave policy. ESOPs for early team members. Joining bonus available. DM for referral.",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "data_ai",
+          "pred": "software_engineering"
+        }
+      }
+    },
+    {
+      "id": "jp-00122",
+      "input": "Monsoon Systems Pvt Ltd is looking for a Payroll Executive. Monsoon Systems Pvt Ltd is hiring! Hamari team tezi se grow kar rahi hai.  Office New Delhi mein hai. Daily office aana hoga. What you'll do: Own end-to-end delivery of key projects. Improve processes and track metrics. Drive quality and timely execution. Skills: HRMS, recruitment. Local language knowledge is a plus. Experience: 5+ years. 11 se 13 lakh per annum. This role reports to our co-founder. Free lunch and snacks. Notice period: 30 days or less preferred. Flexible leave policy. Apply karo aaj hi!",
+      "wrong_fields": {
+        "role_category": {
+          "gold": "finance_hr",
+          "pred": "software_engineering"
+        },
+        "work_mode": {
+          "gold": "onsite",
+          "pred": "remote"
+        }
+      }
+    }
+  ],
+  "name": "base"
+}

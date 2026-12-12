@@ -1,0 +1,11 @@
+Orbitline Software Pvt Ltd
+Payslip for the month of November 2026
+Employee Name: Varun Bhat
+Employee ID: E2918
+Date of Birth: 04/12/1990
+Earnings: Basic 49,050 | HRA 19,620 | Other 29,430
+Gross Earnings: Rs 98,100
+Total Deductions: Rs 10,100
+Net Pay: Rs 88,000
+Pay Date: 30/11/2026
+Bank A/c: XXXXXX9088

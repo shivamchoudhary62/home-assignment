@@ -1,0 +1,10 @@
+Orbitline Software Pvt Ltd
+Payslip for the month of November 2026
+Employee Name: Divya Reddy
+Employee ID: E1108
+Earnings: Basic 21,900 | HRA 8,760 | Other 13,140
+Gross Earnings: Rs 43,800
+Total Deductions: Rs 3,800
+Net Pay: Rs 40,000
+Pay Date: 30/11/2026
+Bank A/c: XXXXXX3627

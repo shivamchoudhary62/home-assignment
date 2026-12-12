@@ -1,0 +1,10 @@
+Nimbus Tech Pvt Ltd
+Payslip for the month of November 2026
+Employee Name: Swati Malhotra
+Employee ID: E7687
+Earnings: Basic 22,650 | HRA 9,060 | Other 13,590
+Gross Earnings: Rs 45,300
+Total Deductions: Rs 5,300
+Net Pay: Rs 40,000
+Pay Date: 30/11/2026
+Bank A/c: XXXXXX2661
