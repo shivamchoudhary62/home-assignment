@@ -1,5 +1,5 @@
 {
-  "n": 300,
+  "n": 200,
   "field_precision": 1.0,
   "field_recall": 1.0,
   "field_f1": 1.0,

@@ -1,0 +1,9 @@
+PAYSLIP — Zomato Limited
+Employee Name: Nikhil Gupta
+Employee Code: EMP76809
+Date of Birth: 2001-10-17
+Salary Month: November 2026
+Basic Salary: INR 48,400
+House Rent Allowance: INR 22,000
+Other Allowances: INR 17,600
+Net Monthly Income (Take Home): INR 88,000

@@ -1,0 +1,9 @@
+PAYSLIP — Bajaj Finserv Ltd.
+Employee Name: Vihaan Kulkarni
+Employee Code: EMP16705
+Date of Birth: 1979-08-18
+Salary Month: November 2026
+Basic Salary: INR 18,150
+House Rent Allowance: INR 8,250
+Other Allowances: INR 6,600
+Net Monthly Income (Take Home): INR 33,000

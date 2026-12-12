@@ -1,0 +1,9 @@
+PAYSLIP — Wipro Enterprises Pvt. Ltd.
+Employee Name: Aadhya Reddy
+Employee Code: EMP48177
+Date of Birth: 1988-06-20
+Salary Month: November 2026
+Basic Salary: INR 39,600
+House Rent Allowance: INR 18,000
+Other Allowances: INR 14,400
+Net Monthly Income (Take Home): INR 72,000

@@ -1,0 +1,9 @@
+PAYSLIP — HDFC Bank Ltd.
+Employee Name: Aditya Sharma
+Employee Code: EMP13694
+Date of Birth: 1993-09-15
+Salary Month: November 2026
+Basic Salary: INR 33,000
+House Rent Allowance: INR 15,000
+Other Allowances: INR 12,000
+Net Monthly Income (Take Home): INR 60,000

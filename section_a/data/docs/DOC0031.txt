@@ -1,0 +1,9 @@
+वेतन पर्ची / MONTHLY SALARY SLIP
+कंपनी / Employer: Larsen & Toubro Infotech
+कर्मचारी का नाम / Employee Name: Rohan Malhotra
+Employee ID: EMP76683 | DOB: 1970-09-17
+माह / Pay Period: November 2026
+Basic Pay: INR 18,700
+HRA: INR 8,500
+Special Allowance: INR 6,800
+कुल मासिक आय / Net Monthly Income: INR 34,000

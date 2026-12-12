@@ -1,0 +1,9 @@
+PAYSLIP — Tech Mahindra Ltd.
+Employee Name: Swati Tiwari
+Employee Code: EMP63665
+Date of Birth: 1974-04-27
+Salary Month: November 2026
+Basic Salary: INR 10,285
+House Rent Allowance: INR 4,675
+Other Allowances: INR 3,740
+Net Monthly Income (Take Home): INR 18,700

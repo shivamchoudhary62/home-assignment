@@ -1,0 +1,9 @@
+PAYSLIP — Mahindra & Mahindra Ltd.
+Employee Name: Ritu Mishra
+Employee Code: EMP60678
+Date of Birth: 2001-05-15
+Salary Month: November 2026
+Basic Salary: INR 41,250
+House Rent Allowance: INR 18,750
+Other Allowances: INR 15,000
+Net Monthly Income (Take Home): INR 75,000

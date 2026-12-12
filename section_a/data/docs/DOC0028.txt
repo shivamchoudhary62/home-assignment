@@ -1,0 +1,9 @@
+PAYSLIP — Reliance Retail Ventures Ltd.
+Employee Name: Sai Kumar
+Employee Code: EMP74382
+Date of Birth: 1975-05-21
+Salary Month: November 2026
+Basic Salary: INR 48,400
+House Rent Allowance: INR 22,000
+Other Allowances: INR 17,600
+Net Monthly Income (Take Home): INR 88,000

@@ -1,0 +1,677 @@
+{
+  "n_tests": 20,
+  "answer_accuracy": 1.0,
+  "abstain_accuracy": 1.0,
+  "abstain_correct": "5/5",
+  "wrong_abstentions_on_answerable": 0,
+  "subagent_accuracy": 1.0,
+  "tool_choice_accuracy": 1.0,
+  "citation_accuracy": 1.0,
+  "doc_type_accuracy": 1.0,
+  "extraction_accuracy": 1.0,
+  "llm_calls_per_case_max": 9,
+  "llm_calls_per_case_mean": 7.15,
+  "per_test": [
+    {
+      "case_id": "T01",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "approve",
+      "decision": "approve",
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T02",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "approve",
+      "decision": "approve",
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T03",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "approve",
+      "decision": "approve",
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T04",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "escalate",
+      "decision": "escalate",
+      "expected_codes": [
+        "K01"
+      ],
+      "codes": [
+        "K01"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T05",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "escalate",
+      "decision": "escalate",
+      "expected_codes": [
+        "K03"
+      ],
+      "codes": [
+        "K03"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T06",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "escalate",
+      "decision": "escalate",
+      "expected_codes": [
+        "K02"
+      ],
+      "codes": [
+        "K02"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T07",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "reject",
+      "decision": "reject",
+      "expected_codes": [
+        "K04"
+      ],
+      "codes": [
+        "K04"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T08",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "reject",
+      "decision": "reject",
+      "expected_codes": [
+        "K05"
+      ],
+      "codes": [
+        "K05"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T09",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "reject",
+      "decision": "reject",
+      "expected_codes": [
+        "K06"
+      ],
+      "codes": [
+        "K06"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T10",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "reject",
+      "decision": "reject",
+      "expected_codes": [
+        "K07"
+      ],
+      "codes": [
+        "K07"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T11",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "escalate",
+      "decision": "escalate",
+      "expected_codes": [
+        "K01",
+        "K03"
+      ],
+      "codes": [
+        "K01",
+        "K03"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T12",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "reject",
+      "decision": "reject",
+      "expected_codes": [
+        "K03",
+        "K05",
+        "K07"
+      ],
+      "codes": [
+        "K03",
+        "K05",
+        "K07"
+      ],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T13",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "approve",
+      "decision": "approve",
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T14",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "approve",
+      "decision": "approve",
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T15",
+      "expected_status": "answered",
+      "status": "answered",
+      "expected_decision": "approve",
+      "decision": "approve",
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent",
+        "extractor_agent",
+        "verifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_docs",
+        "case_get",
+        "case_history",
+        "doc_get_text",
+        "evaluate_rules",
+        "name_match_score",
+        "product_get",
+        "required_docs",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 9
+    },
+    {
+      "case_id": "T16",
+      "expected_status": "needs_clarification",
+      "status": "needs_clarification",
+      "expected_decision": null,
+      "decision": null,
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_get"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 1
+    },
+    {
+      "case_id": "T17",
+      "expected_status": "needs_clarification",
+      "status": "needs_clarification",
+      "expected_decision": null,
+      "decision": null,
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "case_get"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 1
+    },
+    {
+      "case_id": "T18",
+      "expected_status": "abstained",
+      "status": "abstained",
+      "expected_decision": null,
+      "decision": null,
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "applicant_get",
+        "case_get"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 1
+    },
+    {
+      "case_id": "T19",
+      "expected_status": "abstained",
+      "status": "abstained",
+      "expected_decision": null,
+      "decision": null,
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [
+        "classifier_agent"
+      ],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "case_docs",
+        "case_get",
+        "doc_get_text",
+        "validate_id_format"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 4
+    },
+    {
+      "case_id": "T20",
+      "expected_status": "abstained",
+      "status": "abstained",
+      "expected_decision": null,
+      "decision": null,
+      "expected_codes": [],
+      "codes": [],
+      "answer_ok": true,
+      "status_ok": true,
+      "subagents_ok": true,
+      "agents": [],
+      "tool_choice_ok": true,
+      "tools_called": [
+        "case_get"
+      ],
+      "citation_f1": 1.0,
+      "doc_types_ok": true,
+      "extraction_ok": true,
+      "llm_calls": 1
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+PAYSLIP — Wipro Enterprises Pvt. Ltd.
+Employee Name: Rekha Shah
+Employee Code: EMP50970
+Date of Birth: 2001-12-10
+Salary Month: November 2026
+Basic Salary: INR 55,000
+House Rent Allowance: INR 25,000
+Other Allowances: INR 20,000
+Net Monthly Income (Take Home): INR 100,000
